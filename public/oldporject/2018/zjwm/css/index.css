@@ -1,0 +1,111 @@
+@charset "utf-8";
+/* CSS Document */
+body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,form,input,textarea,p,th,td{margin:0;padding:0;}
+a{ text-decoration:none;}
+li{ list-style:none;}
+i{ font-style:normal;}
+a img{ display:block; border:none;}
+.left{ display:inline; float:left;}
+.right{ display:inline; float:right;}
+.clear:after{ display:block; content:""; clear:both;}
+.clear{ zoom:1;}
+
+
+input,select { border:none 0; background:none; font-family:"Microsoft YaHei","Helvetica Neue",Helvetica,Arial,sans-serif;}
+textarea, input, select { outline:none; resize: none; /*appearance:none; -moz-appearance:none; -webkit-appearance:none;*/}
+table { table-layout:fixed; border-collapse:collapse;}
+body{ font-family:"Microsoft YaHei","Helvetica Neue",Helvetica,Arial,sans-serif; color:#333;}
+input{ letter-spacing:1px;}
+::-webkit-input-placeholder{ font-size:14px;}
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+button {
+-webkit-appearance: none;
+border-radius:0;
+}
+
+.z-logo{width:7rem;height:auto; left:6.5rem;top:11rem;z-index:3;}
+.logo-font{height:30px; width:100%; top:17rem; right: 0px;  text-align: center;}
+.logo-font span{ font-size:1.2rem; color:#e3cd9a; line-height: 30px; }
+ 
+
+.two-font{ position: absolute;top:4.5rem; right:3rem; background:url(../images/wenzit.png) no-repeat; background-size:contain; height:3rem; width:13rem;}
+.two-font-fz{position: absolute;top:4rem; right:0.5rem; background:url(../images/fazs.png) no-repeat; background-size:contain; height:3rem; width:13rem;}
+.two-font-fz-x{position: absolute;top:4rem; left:0.5rem; background:url(../images/gul.png) no-repeat; background-size:contain; height:3rem; width:13rem;}
+.two-font-fz-z{position: absolute;top:4rem; right:0.5rem; background:url(../images/fuck.png) no-repeat; background-size:contain; height:3rem; width:13rem;}
+.jd-six .two-font-fz-z{background:url(../images/61.png) no-repeat;background-size:contain;}
+.two-font-gs{ position: absolute; width:14rem; top:10rem; left: 3rem;color:#fefefd;}
+.two-font-gs span{font-size: 16px;  font-weight: 500; line-height: 25px;}
+
+.three-page{position: absolute; width: 19rem;  height: 100%; top: 0; left:0.5rem; }
+
+.three-page .two-font{ left:0; text-align: left; } 
+
+.three-time-left{ width:19rem; }
+
+.three-time-left img{ float:left;  width: 1.4rem; height:1rem;  background: 100% 100%;z-index: 1;}
+.three-time-left p{ float:left;font-size:12px;  width:17.5rem; height:auto; color: #fefefd; padding:4px 3px; background:#171413; 
+border-top:1px solid #fff; 	border-bottom:1px solid #E3CD9A; border-left:1px solid #fce8bd;border-right:1px solid #fce8bd;box-sizing:border-box; margin:5px 0;}
+
+
+
+.z-xt{ position: absolute; top: 7.5rem; left:8.7rem; height: 20rem; width: 3px; z-index: 10; background: #E3CD9A;}
+
+.z-rw{ position: absolute; top: 5rem; width: 4rem; height:4rem; left: 8rem; background: 100% 100%;}
+
+.rwtk{ height: 1.5rem; width: 8rem; position: absolute; top:9.5rem; left: 6rem; background: url(../images/xmk.png) no-repeat; background-size: 100% 100%;
+ color: #E3CD9A; text-align: center; font-size: 16px; line-height: 1.5rem; font-weight: 500;}
+ 
+.rwtk2{ height: 1.5rem; width: 16rem; position: absolute; top: 11rem; left:2rem; background:url(../images/js.png)no-repeat; background-size: 100% 100%;
+ color: #fff; text-align: center; font-size: 16px; line-height: 1.5rem; font-weight: 500;}
+ 
+ .rwtk3{ height:auto; width: 16rem; position: absolute; top: 13rem; left:2rem; color:#fefefd; text-indent: 2em;   font-size: 0.75rem; line-height: 1.5rem; font-weight: 500;}
+ 
+.z-lb{ height: 12rem; width: 20rem; background-size: 100% 100%; position: absolute; top: 18rem; left: 0; background-size: 100% 100%;}
+
+
+
+.fx-z-rw{position: absolute; top:12rem; width: 7rem; height:7rem; left: 1.5rem; background: 100% 100%;}
+
+.fx-z-rw-down{position: absolute; bottom:6rem; width: 7rem; height:7rem; left: 1.5rem; background: 100% 100%;}
+
+.six{position: absolute; top:3.7rem; width: 4.5rem; height:5rem; right: 0.7rem; background: 100% 100%;}}
+
+.six-down{position: absolute; bottom:3.7rem; width: 4.5rem; height:5rem; left: 0.7rem; background: 100% 100%;}}
+
+.six-left{position: absolute; top:3.7rem; width: 4.5rem; height:5rem; right: 1rem; background: 100% 100%;}
+
+
+.six-left-down{position: absolute; down:3.7rem; width: 4.5rem; height:5rem; left: 1rem; background: 100% 100%;}
+
+.six-an{ position:absolute;right:2rem; top:50%; margin-top:-4.5rem;height:9rem;  width:7rem;}
+
+
+@media screen and (min-width:376px){
+	body .three-time-left p{ padding:10px 0; margin:5px 0;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,57 @@
+
+.bj{position:fixed; top:0; left:0;  width:100%; height:100%; background: url(../img/bj.png) no-repeat; background-size:100% 100%; z-index: -1;}
+
+.z-title{ width: 18rem; margin-left: 1rem; margin-top: 3rem; background-size: 100%;}
+ 
+.list-btn{ position: absolute; bottom: 5rem; left:2.5rem; width:15rem;}
+.list-btn .tu{ width: 5rem; padding:2px;}
+.h-title{ position: absolute; right: 1rem; top: 2rem; height: 2rem;  background-size:contain;}
+.conter{ color: #fcf8b6; font-size: 16px; width: 18rem; margin-left: 1rem; margin-top: 6rem; padding-bottom: 1rem; 
+border-top: 2px dashed #fcf8b6;border-bottom: 2px dashed #fcf8b6; margin-bottom: 1rem;}
+
+
+.outside{margin-top: 1rem;}
+
+
+
+.inside{ width: 16rem; margin-left: 1rem;color: #FFFFFF; font-size: 14px; line-height: 1.2rem; display: none; }
+
+.icon{ display: inline-block; height: 12px; width: 14px; background: url(../img/right.png) no-repeat; background-size: 100% 100%; }
+
+.css-wenzi{ font-size:12px; line-height:100%;}
+
+	@keyframes mymove {
+			0% {
+				opacity: 1
+			}
+			50% {
+				opacity: 0
+			}
+			100% {
+				opacity: 1
+			}
+		}
+		
+		@-webkit-keyframes mymove
+		/*Safari and Chrome*/
+		
+		{
+			0% {
+				opacity: 1
+			}
+			50% {
+				opacity: 0.1
+			}
+			100% {
+				opacity: 1
+			}
+		}
+		
+		.fhblock{
+			position:fixed; bottom:15%; right:10px; height:2.5rem; width:2.5rem; background-size:100%;
+			
+			animation: mymove 2s infinite;
+			-webkit-animation: mymove 2s infinite;
+			/*Safari and Chrome*/
+			opacity: 0;
+		}

@@ -1,0 +1,67 @@
+
+.jdbjt{ position:fixed; top:0; left:0; background:url(../img/bj.jpg) no-repeat; height: 100%; width: 100%; background-size: 100% 100%; z-index:-1;}
+.head-img{width:20rem; height:12rem; background: url(../img/1.jpg) no-repeat; background-size: 100% 100%; position: relative;}
+.imgdown{ position:absolute; bottom:1rem; left:0; width: 20rem;}
+.imgdown p{text-align: center; color: #FFF; font-size: 14px; font-weight: bold;}
+
+.conter{margin:0 1rem; }
+
+
+
+.tit-btn span{line-height:30px;}
+.z-table{font-size: 12px; width: 100%;}
+.success1{ background: #181207; color:#aaa79c;}
+tr{height: 30px;}
+.kz-font{margin: 0.5rem 0;}
+ .font-wenzi{line-height: 3rem; height:2.5rem;  width: 18rem; margin-left: 1rem; color: #FFFFFF; font-weight: bold; text-indent:1em;}
+.aa{ height: 5rem; width: 100%;}
+.bb{ height: 5rem; width: 100%;}
+.conter .nav-pills>li.active>a, .conter .nav-pills>li.active>a:focus, .conter .nav-pills>li.active>a:hover{ background-color:#000000 ; color:#c29738; font-size: 12px; font-weight: bold; 
+ border-bottom: 2px solid #c29738; border-radius: 0;}
+ body .nav>li>a:focus, body .nav>li>a:hover{ background-color: #000000;}
+
+.z-li a{width: 100%; border-bottom: 2px solid #ccc; color: #aaa79c; font-size: 12px; }
+body .nav-pills>li+li{ margin: 0;}
+.conter .col-xs-6{padding: 0;}
+.conter .col-xs-3{padding: 0;}
+.conter .col-xs-4{padding: 0;}
+
+.conter .nav-pills>li>a{border-radius: 0;}
+.person-img{height: 2rem; width:2rem; background-size: 100% 100%;}
+.chun-img{height: 3rem; width:2.5rem; background-size: 100% 100%;}
+.tab-bian{font-size: 12px; margin-top: 0.5rem; padding-bottom: 0.5rem;}
+.z-weit{line-height: 1rem;}
+.wenxzi{background: #f7e27e; padding:0.4rem 0.7rem; color: #bc4518; font-weight: bold;font-size:12px; }
+.z-phone{margin-left:0.5rem;}
+.hanggao{ margin-top: 0.5rem; color:#aaa79c ;}
+.foot{ padding: 1.5rem 0 2rem 0;}
+.z-btn{ width: 12rem; display: block;  text-decoration:none; margin-left: 4rem; height:1.5rem;  font-weight: bold; 
+box-shadow: inset 0px -10px 12px rgba(182, 149, 72, .2); 
+border-radius: 20px; border:1px solid #b69548; background: #fafbf1; font-size:0.75rem; text-align: center; line-height:1.5rem; font-size: 14px; color: #000;}
+
+
+.z-yy{ width:100%; height:100%; position:fixed; top:0; left:0; background:#000; opacity:0.3;}
+.z-alert{ padding: 1rem 0; width:16rem;  position:absolute; top:40%; left:2rem; z-index:1; border-radius:5px; background: #FFFFFF;}
+.z-fsize{ font-size:14px; font-weight:bold; padding:0 0.8rem 0.8rem;}
+.z-alert button{ margin:0 1rem; font-weight:bold; background:#c49e47; color:#fff; }
+
+
+.z-close{position: absolute; right:-5px;top: -0.7rem; height:1.5rem; width:1.5rem; background-size: 100% 100%;}
+.z-center{position: absolute; top: -1.5rem; height:2.5rem; width: 10rem; left:4rem; background-size: 100% 100%;}
+body .btn.focus, body .btn:focus, body .btn:hover{ color:#fff;}
+
+
+.foot-font{margin:1.5rem 1rem 1rem 2.5rem; font-size:14px; }
+.foot-font p{ position:relative; font-size:14px; }
+.foot-font p span{ position:absolute; top:2px; left:-24px;}
+.zibiao{height:16px; width:16px; border-radius:50%;  background:#f9efd6; border: 1px solid #363535; text-align:center; display:inline-block; font-size:14px; line-height:16px; color:#5e5e5e;}
+
+body .table>tbody>tr>td, body .table>tbody>tr>th,  body .table>tfoot>tr>td,  body .table>tfoot>tr>th,  body .table>thead>tr>td,  body .table>thead>tr>th{border-top:1px solid #000000;}
+
+.j_gzz{color: #ead6bd;
+    border: 1px solid #d5ba7d;
+    padding: 5px 10px;
+    border-radius: 10px; text-decoration:underline;
+	}
+.fanyan{ width:18rem; margin-left:1rem;}
+.fanyan a{color:#aaa79c; border:1px solid #bba07c; padding:1px 5px; border-radius:3px; background:#000000; margin-top:10px; font-size:12px;}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=0">
+<title>列表页</title>
+<script src="js/jquery-2.1.4.min.js"></script>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/mobile-preview.css?v=20260623">
+
+	<!--时间插件-->
+		<script>
+			window.onload=function(){
+				setInterval(function() {
+					tick("j_time",2015, 9, 30,2,2,2);
+				}, 1000);
+
+				function tick(name,year, mon, day,shi,fen,miao) {
+					// 目标时间
+					var oTargetDate = new Date();
+					oTargetDate.setYear(year);
+					oTargetDate.setMonth(mon, day); // 6月1日
+					oTargetDate.setHours(shi,fen,miao, 0);
+					var nTarget = oTargetDate.getTime();
+					// 当前时间
+					var oNowDate = new Date();
+					var nNow = oNowDate.getTime();
+					// 总秒数
+					var total = parseInt((nTarget - nNow) / 1000);
+					// 转换
+					var d = parseInt(total / 86400);
+					total %= 86400;
+					var h = parseInt(total / 3600);
+					total %= 3600;
+					var m = parseInt(total / 60);
+					total %= 60;
+					var s = total;
+			
+					document.getElementById(name).innerHTML='倒计时：' + d + '天' + h + '小时' + m + '分钟' + s + '秒';
+				}
+				
+			};
+		</script>		
+	</head>
+	<script>
+		(function(){
+			var clientWidth = document.documentElement.clientWidth || window.innerWidth || 375;
+			var previewWidth = clientWidth >= 430 ? 375 : clientWidth;
+			window.__mobilePreviewWidth = previewWidth;
+			document.getElementsByTagName("html")[0].style.fontSize = previewWidth / 20 + "px";
+		})();
+	</script>
+	
+	<style>
+		*{padding:0;margin:0; font-size: 0.75rem;}
+		h1,h2,h3,h4,h5,h6,strong,b{ font-weight:normal;}
+		i,em{font-style:none;}
+		body{ font-size:12px;}
+		a{ text-decoration:none; color:#000;}
+		ul,ol{list-style:none;}
+		.clearfix:after{ display:block; content:''; clear:both;}
+		.clearfix{ zoom:1;}
+		img{vertical-align:top;}
+		.fl{ float:left;}
+		.fr{ float:right;}
+		
+		body{ background:#79c3d0;}
+		h2{ text-align:center; line-height:3rem; background:#ef595a;height:3rem; margin-top:30px; color:#fff; background-size:contain; font-size:1rem; font-weight:bold;}
+		.list{ width:18rem; margin:0 auto; height:100%; overflow:hidden;}
+		.list input{ width:100%; margin:1rem 0;  }
+		.ico-gather{ width:100%; padding:1.2rem 0; background:#fff; border-radius:0.4rem;}
+		.divlo{ width:100%;  margin-top:1rem; margin-left:1.2rem; font-size:1rem; color:#999; font-weight:500;}
+		.divrt{ width:14rem;}
+		.icoch{ height:3rem; width:3rem; border:1px solid #ccc; margin-top:1.2rem; margin-left:1.2rem; border-radius:0.3rem; background:#ccc;  background-size:100% 100%; position:relative;}
+		
+		.icoch img{ width:100%; height:100%; border-radius:0.3rem;}
+		.divrt i{position:absolute; top:-0.75rem; right:-0.75rem; font-size:1.2rem; height:0.8rem; width:0.9rem; border:1px solid #ccc;
+		 border-radius:0.2rem; background:red; color:#fff;  text-align:center; line-height:0.8rem; font-style:normal;}
+		textarea{resize: none; margin:1rem 0;}
+		.z-btn{ width:100%; margin-bottom:2rem;background:#ef595a; color:#FFF; font-weight:bold;}
+		
+		
+		.fix-number{ height:2.4rem; background:#ef595a; position:fixed; bottom:0; left:0; width:100%; z-index:1;}
+		.fix-number .chunk{cursor: pointer; white-space: nowrap; text-align:center; width:50%; line-height:2.4rem; float:left; color:#fff; font-size:0.875rem; font-weight:500; font-family:"黑体";}
+	
+		.fix-number .chunk a{text-decoration:none; color:#000; color:#fff;}
+		
+		.a1{ background:url(images/cans.png) no-repeat 26% 45%;}
+		.a2{ background:url(images/huodz.gif)no-repeat 26% 45%;}
+		.stern{ text-align: center;  font-family: "微软雅黑"; font-size: 0.7rem; font-weight:500; color:#000; padding-bottom: 2.5rem;}
+		#birthday{ background:#fff;}
+		#j_time {
+			position: fixed;
+			top: 10px;
+			left: 50%;
+			z-index: 100;
+			margin-left: -98px;
+			color: #D71A31;
+			font-family: 'Arial';
+			font-size: 14px;
+			font-weight: bold;
+		}
+		.z-zdz{
+    display: block;
+
+   	border-radius:6px;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+    -webkit-transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+    -o-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;"}
+    </style>
+
+	<body>
+    	<div id="j_time"></div>
+    	<h2>投稿报名表</h2>
+        <div class="list">
+        	<input class="form-control input-lg" type="text" placeholder="姓名:">
+        	<input class="form-control input-lg z-zdz"  type="date" placeholder="年龄:">
+        	<input class="form-control input-lg" type="text" placeholder="电话:">
+            <div class="ico-gather  ">
+            	<div class=" divlo">照 片:可上传1-5张</div>
+            	<div class=" divrt clearfix">
+                	<div class="icoch fl">
+                    	<img src="images/0df431adcbef760902aa8ae42bdda3cc7cd99e23.jpg">
+                    	<i>×</i>
+                    </div>
+                	<div class="icoch fl">
+                    	<img src="images/shangchan.png">
+                    </div>
+                	<div class="icoch fl">
+                  	  <img src="images/shangchan.png">
+                    </div>
+                	<div class="icoch fl">
+                  	  <img src="images/shangchan.png">
+                    </div>	
+                    <div class="icoch fl">
+                    	<img src="images/shangchan.png">
+                    </div>
+                </div>
+             
+            </div>
+            <textarea class="form-control" rows="3" placeholder="参赛宣言：";></textarea>
+      		<button class="btn btn-sm z-btn">提交信息</button>
+        </div>
+       
+       
+  
+    <div class="fix-number clearfix">
+			
+			<div class="chunk">
+                <a href="index.html"><p class="a1">返回主页</p></a>
+            </div>
+			<div class="chunk">
+                <a href="#"><p class="a2" >活动规则</p></a>
+            </div>
+      </div>
+      <div class="stern">
+       		 <p>你好</p>
+			<p>技术支持:微早教</p>
+	</div>
+</body>
+</html>

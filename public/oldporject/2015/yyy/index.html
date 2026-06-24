@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<title>无标题文档</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" />
+<link rel="stylesheet" href="css/index.css?v=20260623" />
+<link rel="stylesheet" href="css/mobile-preview.css?v=20260623">
+</head>
+
+<body id="i_body">
+<audio id="bgaudio" src="http://7d9r52.com1.z0.glb.clouddn.com/wzj_mp3__14301197787160.mp3"></audio>
+<div id="j_time"></div>
+<div class="z-head"></div>
+<div id="hand"class="rock hand hand-animate"></div>
+<p class="gz figure"> 每天使用3次</p>
+<p class="gz figure2"><a style=" color:#fff; border-bottom:1px solid #fff;" href="#">活动规则</a></p>
+<a href="list.html" class="z-zbtn"></a>
+<span class="gz figure3">机构名称</span>
+<span class="gz figure4">技术支持:微早教</span>
+<!--下面是摇出来的三个弹窗 表格 中奖 没中奖-->
+<div id="j_clear">
+        <div class="rule-box"></div>
+            <div class="sheet">
+            <div id="result" class="j_close"></div>
+            <table class="bige">
+                <thead>
+                    <tr>
+                        <th colspan="2" class="text-center">请完善个人信息</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="z-bdz"><div class="z-zt">宝宝姓名：</div></td>
+                        <td><input class="form-control" type="text" ></td>
+                    </tr>
+                   <tr>
+                        <td class="z-bdz"><div class="z-zt">家长电话：</div></td>
+                        <td>
+                            <input class="form-control" type="tel">
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="z-bdz"><div class="z-zt">宝宝生日：</div></td>
+                        <td>
+                            <input style="line-height:100%; font-size:14px;"  class="birthday" type="date">
+                        </td>
+                    </tr>
+                       
+                   
+                         <td class="z-bdz"><div class="z-zt">验证码：</div></td>
+                  
+                    <td style="position:relative;">
+                        
+                        <input style="width:56%;" class=" pull-left form-control  text-left" type="tel">
+                        <button class="btn btn-info btn-sm pull-right btn-center-dw11" style="width:40%; ">获 取</button>
+                    </td>
+
+            	</tr> 
+                 <tr>
+                     <td class="z-bdz"><div class="z-zt">上传图片：</div></td>
+                    <td>
+                       	<div style=" height:30px; width:100%; background:#2E2E2E;color:#fff; line-height:30px; text-align:center; border-radius:3px;">
+                        上传图片
+         				 <input type="file" style="height:30px; width:100%; overflow:hidden; opacity:0; filter: alpha(opacity=0);" />
+ 					  </div>
+                    </td>
+                </tr>  
+                
+                 <tr>
+                      <td class="z-bdz"><div class="z-zt">微信：</div></td>
+                    <td>
+                        <input class="form-control" type="tel">
+                    </td>
+                </tr>
+                
+             
+                 <tr>
+                    <td class="z-bdz"><div class="z-zt">留言：</div></td>
+                    <td>
+                       <textarea class="form-control " style="resize:none; " rows="2"></textarea>
+                    </td>
+                </tr>       
+                
+                 <tr>
+                 
+                    <td colspan="2" class="text-center">
+                        <button  class="btn btn-success btn-center-dw" id="j_win" type="submit">提 交</button>
+                    </td>
+                
+        	    </tr>
+       
+            </tbody>
+         </table>
+       </div>
+    </div>
+<div class="no-win">
+	<div class="not-winning"></div>
+	<p class="character">自定义文字</p>
+</div>
+<div class="yes-win">
+    <div class="winning"></div>
+     <p class="character">自定义文字</p>
+</div>
+<script src="js/jquery-2.1.4.min.js"></script>
+<script src="js/yao.js"></script>
+<script>
+$(function(){
+openration();
+document.getElementsByTagName("html")[0].style.fontSize = ((document.documentElement.clientWidth || window.innerWidth) >= 768 ? 375 : (document.documentElement.clientWidth || window.innerWidth)) / 20 + "px";
+
+$(".figure").css('left',($("body").width()-$(".figure").width())/2);
+
+$(".figure2").css('left',($("body").width()-$(".figure2").width())/2);
+
+$(".z-zbtn").css('left',($("body").width()-$(".z-zbtn").width())/2);
+
+$(".figure3").css('left',($("body").width()-$(".figure3").width())/2);
+
+$(".figure4").css('left',($("body").width()-$(".figure4").width())/2);
+$("#result, #j_win").on("click", function(){
+	$("#j_clear").hide();
+});
+$(".btn-center-dw").click(function(){
+	$("#j_clear").hide();
+});
+$(".character:hidden").css('margin-Left',-($(".figure3").width())/2);
+$(".no-win").click(function(){
+	$(this).hide();
+});
+$(".yes-win").click(function(){
+	$(this).hide();
+});
+});
+</script>
+</body>
+</html>

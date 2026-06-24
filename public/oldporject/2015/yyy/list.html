@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<title>无标题文档</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" />
+<link rel="stylesheet" href="css/index.css?v=20260623" />
+<link rel="stylesheet" href="css/mobile-preview.css?v=20260623">
+</head>
+
+<body id="i_body">
+<div class="z-head"></div>
+<div style="height:10rem;"></div>
+<div class="i-body">
+	<div class="i-btn">
+    	<div class="direct clearfix">
+    		<span class="fl">我的奖品</span>
+        	<a href="index.html" class="f-btn fr">返 回</a>
+    	</div>
+    </div>
+    <div class="i-table-box">
+    <div class="table-responsive">
+    <table class="i-form">
+    	   
+        <tbody>
+        	<tr>
+            	<td class="i-w1">序号</td>
+            	<td class="i-w2">奖品图片</td>
+            	<td class="i-w3">奖品名称</td>
+            	<td class="i-w4">兑奖码</td>
+       		</tr>
+        	<tr>           
+                <td class="i-w1">1</td>
+                <td class="i-w2"><img src="images/hehe.png"/></td>
+                <td class="i-w3">苹果手表</td>
+                <td class="i-w4">123456</td>
+            </tr>
+        	<tr>           
+                <td class="i-w1">2</td>
+                <td class="i-w2"><img src="images/hehe.png"/></td>
+                <td class="i-w3">苹果手表</td>
+                <td class="i-w4">123456</td>
+            </tr>
+        	<tr>           
+                <td class="i-w1">3</td>
+                <td class="i-w2"><img src="images/hehe.png"/></td>
+                <td class="i-w3">苹果手表</td>
+                <td class="i-w4">123456</td>
+            </tr>
+        	<tr>           
+                <td class="i-w1">4</td>
+                <td class="i-w2"><img src="images/hehe.png"/></td>
+                <td class="i-w3">苹果手表</td>
+                <td class="i-w4">123456</td>
+            </tr>
+        	<tr>           
+                <td class="i-w1">5</td>
+                <td class="i-w2"><img src="images/hehe.png"/></td>
+                <td class="i-w3">苹果手表</td>
+                <td class="i-w4">123456</td>
+            </tr>
+        	
+        </tbody>
+    </table>
+    </div>
+    </div>
+</div>
+<div ></div>
+<span class="gz figure3">机构名称</span>
+<span class="gz figure4">技术支持:微早教</span>
+<script src="js/jquery-2.1.4.min.js"></script>
+
+
+<script>
+document.getElementsByTagName("html")[0].style.fontSize = ((document.documentElement.clientWidth || window.innerWidth) >= 768 ? 375 : (document.documentElement.clientWidth || window.innerWidth)) / 20 + "px";
+
+$("body").css("height",$(window).height()+"px");
+
+$(".figure3").css('left',($("body").width()-$(".figure3").width())/2);
+
+$(".figure4").css('left',($("body").width()-$(".figure4").width())/2);
+
+setInterval(function() {
+					tick("j_time",2015, 9, 30,2,2,2);
+				}, 1000);
+
+				function tick(name,year, mon, day,shi,fen,miao) {
+					// 目标时间
+					var oTargetDate = new Date();
+					oTargetDate.setYear(year);
+					oTargetDate.setMonth(mon, day); // 6月1日
+					oTargetDate.setHours(shi,fen,miao, 0);
+					var nTarget = oTargetDate.getTime();
+					// 当前时间
+					var oNowDate = new Date();
+					var nNow = oNowDate.getTime();
+					// 总秒数
+					var total = parseInt((nTarget - nNow) / 1000);
+					// 转换
+					var d = parseInt(total / 86400);
+					total %= 86400;
+					var h = parseInt(total / 3600);
+					total %= 3600;
+					var m = parseInt(total / 60);
+					total %= 60;
+					var s = total;
+			
+					document.getElementById(name).innerHTML='倒计时：' + d + '天' + h + '小时' + m + '分钟' + s + '秒';
+				}
+</script>
+</body>
+</html>

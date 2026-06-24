@@ -1,0 +1,60 @@
+.header{ width:100%; height: 100px; margin: 0 auto; background:#131212;}
+.z-nav{ width: 1200px; margin: 0 auto; height: 100%; overflow: hidden;} 
+.z-img{ height: 50px; width: 50px; background: url(../img/logo.png) no-repeat; background-size: 100% 100%;  margin-top: 25px;}
+.danx span{ color: #e8ab19; font-weight: 400; line-height: 100px;  margin-left: 20px; font-size: 32px;  }
+.z-nav-zi {width: 50%; height: 100%;}
+.z-nav li{ float: left; margin-left: 50px;  }
+
+.z-nav-zi li a{ color:#FFFFFF; line-height: 100px; font-size: 20px; }
+.z-nav-zi li a:hover{color:#e8ab19 ;}
+.z-banner{width: 100%; background: center center; background-size: cover;}
+.bodyer{ width: 1200px; margin: 100px auto; margin-top: 100px; }
+.z-hezi{float: left; width: 380px;  box-shadow: 0px 0px 10px 4px #ccc;  overflow: hidden;}
+.z-hezi h3{ font-size: 24px;  text-align: center; line-height: 100px; float: none;}
+.z-hezi h3 span{ border-bottom: 3px solid #E8AB19;}
+.z-hezi img{ width: 100%; height: auto; float: none;}
+.z-hezi a{ color: #FFFFFF;}
+.z-hezi div{ height:50px; width: 120px; line-height: 50px; font-size: 14px; color: #FFFFFF; background:#f6b519; text-align: center; float: right; margin: 20px 0;}
+.footer{height: 300px; width: 100%; background:#131212;  overflow: hidden;}
+.z-wei{width: 1200px; margin:0 auto; height: 100%; margin-top: 100px;}
+
+.z-wl{height: 100%; width: 60%;}
+.z-wl ul{margin-right: 30px;}
+.z-wl div{color: #FFFFFF;}
+.z-wl li{line-height: 30px;}
+.z-wl a{color: #FFFFFF;}
+
+
+.z-fuck{border-left: 1px solid #FFFFFF; line-height: 120px; padding-left: 30px;}
+.xiafang{ margin-top: 20px;}
+.z-wr{ width: 40%;}
+
+
+.z-wr h3{ color: #FFFFFF; line-height: 40px;}
+ .z-w1{margin-left: 80px;}
+.z-w1, .z-w2{ width: 130px; text-align: center;}
+
+.lingy{background: #CCCCCC;}
+.z-mulu {width: 160px; background: #FFFFFF;}
+.z-neirong{width: 970px; background: #FFFFFF;}
+.z-mulu li{height: 60px; line-height: 60px; border-bottom: 1px solid #999; text-align: center;cursor: pointer;}
+.j_xiahua{ border-bottom: 2px solid #E8AB19; line-height:30px; width: 80px; display:inline-block; }
+.j_xiahua1{ border-bottom: 4px solid #E8AB19; line-height:30px; width: 130px; display:inline-block; }
+.w-mulu{ text-align: center; line-height: 60px; background: #131212; color: #F6B519; }
+
+.three-nei{padding:0 30px 50px;display: none;}
+.big-img{width: 100%; margin-top: 40px;}
+.headline{ border-bottom: 1px solid #CCCCCC; line-height: 90px;}
+.three-nei p{ line-height: 30px; }
+.z-shit{width: 840px;}
+.twig{ padding: 40px 30px; }
+.twig-z{border-bottom: 1px solid #CCCCCC; padding: 30px 0;}
+.shujing{text-indent: 2em; line-height: 28px; margin-top: 9px;}
+.news{padding: 50px 50px;}
+
+.zhk{ width: 460px; padding: 30px; border: 1px solid #CCCCCC;}
+
+.zhk img{ width:100%; margin: 15px 0;}
+.smgui li{line-height: 30px; font-size: 18px;}
+.smgui i{display: inline-block; width: 5px; height:5px;  margin: 3px 6px; background: url(../img/yuan.png) no-repeat; background-size: 100% 100%;}
+.smgui a{color: #000;}

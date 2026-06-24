@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="UTF-8">
+		<title>购物车</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script>
+		<style>
+			.pay_list_c1 {
+				width: 24px;
+				height: 18px;
+				float: left;
+				padding-top: 3px;
+				cursor: pointer;
+				text-align: center;
+				margin-right: 10px;
+				background-image: url(img/inputradio.gif);
+				background-repeat: no-repeat;
+				background-position: -24px 0;
+			}
+			
+			.radioclass {
+				opacity: 0;
+				cursor: pointer;
+				-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+				filter: alpha(opacity=0);
+			}
+			
+			.on {
+				background-position: 0 0;
+			}
+		</style>
+	</head>
+
+	<body>
+		<span class="pay_list_c1 on">
+<input type="radio" checked="checked" name="paylist" value="1" class="radioclass">
+</span>
+	</body>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+	</script>
+	
+
+</html>

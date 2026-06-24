@@ -1,0 +1,21 @@
+		<style>
+.dialog-msg { position: fixed; top: 50%; left: 0%; width: 100%; text-align: center; font-size: 16px; }
+.dialog-msg span{ background: rgba(0,0,0,0.8); color:#ffffff; padding: 8px 15px 9px; border-radius: 10px; }
+		</style>
+	<script src="/h5/shopping/js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+	<script>
+		function dialog(str, url, time) {
+		time = time ? time : 1500;
+		$('body').append('<div class="dialog-msg"><span>' + str + '</span></div>');
+		setTimeout(function() {
+			$(".dialog-msg").remove();
+			if(url) {
+				location.href = url;
+			}
+		}, time);
+	}
+	</script>
+	<body></body>
+	<script>
+		dialog('请输入您的手机号码');
+	</script>

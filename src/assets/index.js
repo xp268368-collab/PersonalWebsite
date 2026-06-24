@@ -30,6 +30,26 @@ import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
 
+import corporate_web from "./corporate_web.png";
+import mobile_marketing from "./mobile_marketing.png";
+import user_interactive from "./user_interactive.png";
+import financial_security from "./financial_security.png";
+import faq_pc_cover from "./faq_pc_cover.png";
+import faq_mobile_cover from "./faq_mobile_cover.png";
+import daily_signin_cover from "./daily_signin_cover.png";
+import anniversary_event_cover from "./anniversary_event_cover.png";
+import promotion_landing_cover from "./promotion_landing_cover.png";
+import viral_invite_cover from "./viral_invite_cover.png";
+import about_us_cover from "./about_us_cover.png";
+import gjtp_cover from "./gjtp_cover.png";
+import yyy_cover from "./yyy_cover.png";
+import maibei_mall_cover from "./maibei_mall_cover.png";
+import miniprogram_cover from "./miniprogram_cover.png";
+import maimang_cover from "./maimang_cover.png";
+import mobile_chat_cover from "./mobile_chat_cover.png";
+import data_visualization_cover from "./data_visualization_cover.png";
+import vending_machine_cover from "./vending_machine_cover.png";
+
 export {
   logo,
   backend,
@@ -59,4 +79,23 @@ export {
   carrent,
   jobit,
   tripguide,
+  corporate_web,
+  mobile_marketing,
+  user_interactive,
+  financial_security,
+  faq_pc_cover,
+  faq_mobile_cover,
+  daily_signin_cover,
+  anniversary_event_cover,
+  promotion_landing_cover,
+  viral_invite_cover,
+  about_us_cover,
+  gjtp_cover,
+  yyy_cover,
+  maibei_mall_cover,
+  miniprogram_cover,
+  maimang_cover,
+  mobile_chat_cover,
+  data_visualization_cover,
+  vending_machine_cover,
 };

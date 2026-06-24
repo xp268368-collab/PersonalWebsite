@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8" />
+		<title>注册</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<link rel="stylesheet" type="text/css" href="css/base.css" />
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<script type="text/javascript" src="js/indexregister.js"></script>
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css" />
+		<script type="text/javascript" src="js/bootstrap.min.js" ></script>
+		<style>
+
+		</style>
+	</head>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+	</script>
+
+	<body>
+		<header class="head-logo">
+			<div class="head-content">
+				<img src="img/logo.png" />
+			</div>
+		</header>
+		<section class="in-sign">
+			<form method="post" id="reg_form">
+				<div class="form-group has-zdy has-feedback input-group-lg">
+					<input type="tel" class="form-control input-lg z-shuru txt-phone" id="inputSuccess1" placeholder="请输入手机号码"> 
+					<span class="glyphicon glyphicon-phone form-control-feedback input-lg " style="left: 0;"> </span>
+				</div>
+				<div class="form-group has-zdy has-feedback input-group-lg">
+					<input type="text" class="form-control input-lg z-shuru txt-vericode" id="img_code" placeholder="短信验证 ">
+					<span class="glyphicon glyphicon-envelope form-control-feedback input-lg" style="left: 0;"></span>
+					<span id="get_vericode" style=" position: absolute; top: 0; background: #F4F4F4; right: 10px; height:30px; margin-top: 8px; border-radius: 5px; border:1px solid #C175D9; width:115px; line-height: 30px; text-align: center; ">发送短信</span>
+				</div>
+				<div class="form-group has-zdy has-feedback input-group-lg">
+					<input type="password" class="form-control input-lg z-shuru txt-password" id="inputSuccess1" placeholder="请输入登录密码 ">
+					<span class="glyphicon glyphicon-lock form-control-feedback input-lg" style="left: 0;"></span>
+
+				</div>
+				<div class="form-group has-zdy has-feedback input-group-lg">
+					<input type="password" class="form-control input-lg z-shuru txt-conpwd" id="inputSuccess1" placeholder="确认密码 ">
+					<span class="glyphicon glyphicon-lock form-control-feedback input-lg" style="left: 0;"></span>
+
+				</div>
+				<div class="form-group has-zdy has-feedback input-group-lg">
+					<input type="text" class="form-control input-lg z-shuru " id="inputSuccess1" placeholder="请输入您的邀请码 ">
+					<span class="glyphicon glyphicon-user form-control-feedback input-lg" style="left: 0;"></span>
+
+				</div>
+				<div class="z-tongyi">
+					<input class="pull-left" id="mobileAcceptIpt" type="checkbox" checked="checked" tabindex="-1" class="ipt-err">
+					<span class="pull-left">同意《脉享用户服务协议》</span>
+
+				</div>
+				<br />
+				<button class="btn-sign btn btn-lg" id="btn-register">立即注册</button>
+
+			</form>
+			<footer class="z-foot clearfix">
+				<div class="pull-left">
+					<a style="color: #C175D9;" href="sgin.html">我有账号立即登录></a>
+				</div>
+
+			</footer>
+		</section>
+	</body>
+
+</html>

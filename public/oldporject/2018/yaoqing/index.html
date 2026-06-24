@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1,minimum-scale=1, maximum-scale=1, user-scalable=0">
+		<title></title>
+		<link rel="stylesheet" type="text/css" href="css/base.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css" />
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<script src="js/bootstrap.min.js" type="text/javascript" charset="utf-8"></script>
+		<script src="../common/api-address.js" type="text/javascript" charset="utf-8"></script>
+
+	
+	<link rel="stylesheet" href="../mobile-preview.css">
+</head>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = ((document.documentElement.clientWidth || window.innerWidth) >= 768 ? 375 : (document.documentElement.clientWidth || window.innerWidth)) / 20 + "px";
+	</script>
+
+	<body>
+    	<div class="z-phone-alert" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="z-index: 2000;border:2px solid #d1ac59;  border-radius:5px;">
+				<p class="text-center z-fsize">您的天天铺宝或定期金额不足1000元，现在去投资吧！</p>
+			<div class="text-center">
+					<button class="btn my-success-two " id="j_phone">确定</button>
+				</div>
+			</div>
+		</div>
+        
+    	<div class="tishi-alert" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="z-index: 2000;border:2px solid #d1ac59;  border-radius:5px;">
+				<p class="text-center z-fsize">提醒成功！</p>
+			<div class="text-center">
+					<button class="btn my-success-two " id="j_tishi">确定</button>
+				</div>
+			</div>
+		</div>
+        
+    	<div class="cpm-three" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="z-index: 2000;border:2px solid #d1ac59;  border-radius:5px;">
+				<p class="text-center z-fsize">您的天天铺宝或定期金额不足1000元，现在去投资吧！</p>
+			<div class="text-center">
+					<button class="btn my-success-two " id="j_no">确定</button>
+				</div>
+			</div>
+		</div>
+    	<div class="jdbjt"></div>
+		<div class="w-ka-cpm" style="display: none; ">
+			<div class="z-yy"></div>
+			<div class="z-alert" style=" border-radius: 5px; z-index: 1000; border:2px solid #d1ac59; ">
+
+				<div class="text-center" style="padding: 1rem 1rem; color: #5E5E5E;">
+					恭喜您领取成功，可以在我的奖励下查看记录。
+				</div>
+				<div class="text-center">
+					<button class="btn my-success-two " style="color: #fff; ">领取成功</button>
+				</div>
+			</div>
+		</div>
+		<div class="head-img">
+			<div class="imgdown">
+				<p>
+					<span id="j_guize">
+						<span class="j_gzz" >活动规则</span>
+					</span>
+				</p>
+			</div>
+		</div>
+		<div class="conter">
+			<div class="tit-btn">
+				<div class="kz-font clearfix">
+					<span class="pull-left" style="color:#FFFFFF; font-weight: bold; text-indent:1em;">邀请好友任务</span>
+					<button class="pull-right btn btn-sm" id="j_yaoqing" style="background: #996f14; color: #fff; display: none;">邀请卡</button>
+				</div>
+				<table class="table z-table" style=" border-collapse: separate; margin-bottom:8px;  overflow: hidden; padding:1px;border: 1px solid #bba07c; background: ; border-radius:5px;">
+					<tbody id="award-list">
+						<tr style="background: #000000; color: #aaa79c; font-weight: bold; ">
+							<td style="width: 45%;">连续邀请好友的天数</td>
+							<td>奖励</td>
+							<td class="text-center">领取奖励</td>
+						</tr>
+					</tbody>
+				</table>
+                <div class="clearfix">
+                 <img style=" float:left; height:16px; width:16px; background-size:100% 100%;" src="img/hape.png" />
+                 <p style="font-size:12px; width:17rem; float:left; color:#fff; display:inline-block;">&nbsp;2016.8.28-<span style="">2017.12.31</span>邀请好友前十名可获新款iPhone手机一部！</p>
+			
+                </div>
+                
+			</div>
+
+		</div>
+		<p class="font-wenzi">
+			邀请好友记录
+		</p>
+		<div class="conter" style="border-radius: 5px; background: #000000; overflow: hidden; padding: 5px;">
+			<ul id="myTab" class="nav nav-pills z-li " role="tablist">
+				<li class="active col-xs-6">
+					<a class="tab-lable visited" href="#bulletin" _t="1" role="tab" data-toggle="pill">全部受邀好友</a>
+				</li>
+				<li class="col-xs-3">
+					<a class="tab-lable" href="#rule" _t="2" role="tab" data-toggle="pill">未投资</a>
+				</li>
+				<li class="col-xs-3">
+					<a class="tab-lable" href="#forum" _t="3" role="tab" data-toggle="pill">已投资</a>
+				</li>
+			</ul>
+			<!-- 选项卡面板 -->
+			<div id="myTabContent" class="tab-content tab-bian">
+				<div class="tab-pane fade in active" id="bulletin"> </div>
+				<div class="tab-pane fade" id="rule"></div>
+				<div class="tab-pane fade" id="forum"></div>
+			</div>
+		</div>
+		<div class="fanyan clear" id="pages">
+			<a href="javascript:void(0);" id="prepage" style="float:left; overflow:hidden;"><i style="width: 0; height: 0; display:inline-block; border-top: 4px solid transparent;border-bottom: 4px solid transparent; border-right:8px solid #bba07c; "></i> 上一页</a>
+			<a href="javascript:void(0);" id="nextpage" style="float:right;">下一页 <i style="width: 0; height: 0; display:inline-block; border-top: 4px solid transparent;border-bottom: 4px solid transparent; border-left:8px solid #bba07c; "></i></a>
+		</div>
+		<div class="foot">
+			<a class="z-btn" href="">现在去邀请好友</a>
+		</div>
+		<!--
+		<div class="cpmy" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert">
+				<p class="text-center z-fsize">使用邀请卡后，今天的邀请任<br/>务可以免做是否使用邀请卡？</p>
+				<div class="clearfix">
+					<button class="btn btn-sm pull-left" style="margin-left: 2rem; width: 5rem;" id="money">确认使用</button>
+					<button class=" btn btn-sm pull-right" style="margin-right:2rem; width: 5rem;" id="interest">取消</button>
+				</div>
+			</div>
+		</div>-->
+		<div class="cpm" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="background: #FFFFFF; padding: 1rem 0 0 0;">
+				<p class="text-center z-fsize">亲爱的E人一铺用户</p>
+				<div class="clearfix" style="border-top: 1px solid #ccc;">
+					<span class="pull-left" style="width:50%;text-align: center; line-height: 2rem; color: #c8a556;" _val="" id="money">确认领取</span>
+					<span class="pull-left" id="jxcc" style=" width:50%;text-align: center; line-height: 2rem; color: #c8a556; border-left: 1px solid #ccc;" style="">继续冲刺<span id="interest"></span>天奖励</span>
+
+				</div>
+			</div>
+		</div>
+		<div class="guize" style="display:none ;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="top:10%; width: 18rem; left: 1rem; margin-bottom:2rem; border: 2px solid #d5ba7d;border-radius:10px;">
+				<img class="z-close" src="img/5.png" />
+				<img class="z-center" src="img/7.png" />
+				<div class="foot-font">
+					<p>E人一铺用户登录成功后，需在天天铺宝（或定期标）投资≥1000元时，才有邀请好友资格哟。<span class="zibiao">1</span></p>
+					<p>被邀请人如果投资天天铺宝≥1000元， 则可以获得5000体验金；如果投资定期标≥1000元，则可以获得10元现金奖励。如果同时投资天天铺宝≥1000元+定期标≥1000元，则可以获得10元现金奖励+5000体验金。
+奖励均次日到账。
+						<span class="zibiao">2</span></p>
+					<p>被邀请人投资天天铺宝≥1000元，或者投资定期标≥1000元，或者同时投资天天铺宝≥1000元+定期标≥1000元，邀请人的奖励都是10元现金奖励。<span class="zibiao">3</span></p>
+					<p>连续邀请好礼：用户每天成功邀请至少一位新用户注册并投资天天铺宝或定期标≥1000元，连续邀请7天、30天、90天、365天分别可获得现金奖励38元、188元、666元、3888元。(注：①邀请成功日期以被邀请人投资时间为准；②连续邀请奖励不累加，若用户完成7天邀请任务，还想获得30天的邀请奖励的话，则不能领取7天的任务奖励，否则邀请记录清零，任务天数以7、30、90、365天类推。)
+						<span class="zibiao">4</span></p>
+                        <p>邀请奖励均次日到账，可在“我的”→“我的奖励”下查看，系统结算期间（00：00-06：00）投资金额不符合标准，则奖励不到账。
+						<span class="zibiao">5</span></p>
+					
+					<p> 体验金使用规则：用户得到的体验金奖励可在“我的”→“体验金”下查看并使用。(体验金只能是在体验标使用)
+						<span class="zibiao">6</span></p>
+					
+
+					<p>2016年8月28日-2017年12月31日，在此期间完成“连续邀请好友365天”，且邀请好友人数最多的前十名可获得最新款iphone手机一部。<span class="zibiao">7</span></p>
+			
+
+					<p style="text-align: center; color:#999; font-size:12px;">本次活动最终解释权归E人一铺所有。</p>
+				</div>
+
+			</div>
+		</div>
+	</body>
+	<script>
+	window.onload=function(){
+
+		var aaa = GetQueryString("op");
+					if(aaa == 1) {
+						$(".guize").show();
+				}
+	};
+		function GetQueryString(name) {
+			var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");
+			var r = window.location.search.substr(1).match(reg);
+			if(r != null) return unescape(r[2]);
+			return null;
+		}
+			
+		
+		$(".my-success-two").click(function() {
+			$(".w-ka-cpm").hide();
+		});
+		$(".z-close").click(function() {
+			$(".guize").css("display", "none");
+		});
+		
+
+		$(".z-yy").click(function() {
+			$(".cpm").hide();
+			$(".cpmy").hide();
+			$(".guize").hide();
+		});
+		$("#j_no").click(function() {
+			$(".cpm-three").hide();
+		
+		});
+		$("#jxcc").click(function() {
+			$(".cpm").hide();
+		
+		});
+		$("#j_phone").click(function() {
+			$(".z-phone-alert").hide();
+		
+		});
+		$("#j_tishi").click(function() {
+			$(".tishi-alert").hide();
+		
+		});
+		$("#j_yaoqing").click(function() {
+			$(".cpmy").show();
+
+		});
+		$("#j_guize").click(function() {
+			$(".guize").show();
+
+		});
+
+		//	$(".seven").click(function(){
+		//		$(".cpm").show();
+		//		$(".seven").css("color","#a9873b")
+		//
+		//	});
+
+		//邀请奖励
+		$.post(INV_INVITE, {
+				"user_mobile": GetQueryString("user_mobile"),
+			},
+
+			function(data) {
+				data = JSON.parse(data);
+				var str = '';
+				var count = data.data.count; //签到天数
+
+				for(var i in data.data.awdlist) {
+					var a = parseInt(i) + 1;
+					if(data.data.awdlist.hasOwnProperty(a)) {
+						if(count >= data.data.awdlist[i][4] && count < data.data.awdlist[a][4]) {
+							str += '<tr class="success1" style="color:#aaa79c ; "> <td style="width: 50%;">' + data.data.awdlist[i][0] + '</td><td>' + data.data.awdlist[i][1] + '</td><td class="text-center seven"><a class="j_lq show-'+i+'" style="color:#be9843" onclick="asd(' + i + ', ' + data.data.awdlist[a][4] + ')"  _val="' + i + '">领取</a></td></tr>';
+						} else {
+							str += '<tr class="success1" style="color:#aaa79c ; "> <td style="width: 50%;">' + data.data.awdlist[i][0] + '</td><td>' + data.data.awdlist[i][1] + '</td><td class="text-center seven"><a class="j_lq" style="color:#686868" onclick="return false;">领取</a></td></tr>';
+						}
+					} else {
+						if(count >= data.data.awdlist[i][4]) {
+							str += '<tr class="success1" style="color:#aaa79c ; "> <td style="width: 50%;">' + data.data.awdlist[i][0] + '</td><td>' + data.data.awdlist[i][1] + '</td><td class="text-center seven"><a class="j_lq show-'+i+'" style="color:#be9843" onclick="asd(' + i + ', ' + data.data.awdlist[i][4] + ', false)"  _val="' + i + '">领取</a></td></tr>';
+						} else {
+							str += '<tr class="success1" style="color:#aaa79c ; "> <td style="width: 50%;">' + data.data.awdlist[i][0] + '</td><td>' + data.data.awdlist[i][1] + '</td><td class="text-center seven"><a class="j_lq" style="color:#686868" onclick="return false;">领取</a></td></tr>';
+						}
+					}
+				}
+				$('#award-list').append(str);
+				
+				if(data.data.can == "N") {
+					
+					$(".z-btn").on("click",function(){
+							$(".cpm-three").show();
+							return false;
+					});
+				
+				} else  if(data.data.can == "Y") {
+					$('.z-btn').attr("href", "invite://inviteClick");
+				}
+			}
+		);
+		
+		$('.tab-lable').click(function (){
+			var id = $(this).attr('href');
+			var p = 1;
+			var t = $(this).attr('_t');
+			
+			getLists(t, p, id);
+		})
+		
+		getLists(1, 1, '#bulletin');
+		
+		function getLists(t, p, _id) {
+			var ps = 10;
+			$.post(INV_LISTS, 
+				{"user_mobile": GetQueryString("user_mobile"), 'p':p, 't':t, 'ps':ps},
+				//{"user_mobile": GetQueryString("user_mobile")},
+				function(data) {
+					var str = '';
+					for(var i in data.data.list) {
+						if(data.data.list[i].img == "") {
+							data.data.list[i].img = "img/weisz.png";
+						}
+						if(data.data.list[i].hasInv == 0 && data.data.list[i].Send == 0) {//既没投资也没提醒
+							var str2 = '<div class="pull-right wenxzi tixing-' + i + '" onclick="sengMsg(' + data.data.list[i].user_mobile + ',' + i + ')">提醒<br />投资</div>';
+						} else if(data.data.list[i].hasInv == 0 && data.data.list[i].Send == 1) {//没有投资已经提醒
+							var str2 = '<div class="pull-right wenxzi" style="background:#949494; color:#575654;";>已经<br />提醒</div>';
+						} else {
+							var str2 = '<div class="pull-right wenxzi" style="background:#949494; color:#575654;";>已经<br />投资</div>';
+						}
+						str += '<div class="clearfix hanggao"><div class="pull-left clearfix"><img class="person-img pull-left" src="' + data.data.list[i].img + '" /><div class="pull-left" style="margin-left: 0.3rem; width:7.2rem;"><p class="z-weit">' + data.data.list[i].reg_time + '</p><span>' + data.data.list[i].user_name + '</span></div></div><div class="pull-left z-phone"><p class="z-weit">手机</p><span>' + data.data.list[i].user_mobile + '</span></div>'+str2+'</div>';
+					}
+					$(_id).html(str);
+					
+					$("#prepage").attr('onclick', 'getLists(' + t + ',' + parseInt(p - 1) + ',"'+ _id +'")');
+					$("#nextpage").attr('onclick', 'getLists(' + t + ',' + parseInt(p + 1) + ',"'+ _id +'")');
+					if(parseInt(p - 1) == 0) $("#prepage").removeAttr('onclick');
+					if(parseInt(p + 1) > data.data.total) $("#nextpage").removeAttr('onclick');
+				},
+				'json'
+			);
+		}
+
+		function asd(a, b, c) {
+			$(".cpm").show();
+			$("#money").attr('_val', a);
+			$("#interest").html(b);
+			if(c === false) {
+				$("#jxcc").remove();
+				$("#money").css('width', '100%');
+			}
+			$("#interest").html(b);
+		};
+
+		function sengMsg(mobile, i) {
+			$.post(INV_REMBID, {
+					"inviter": GetQueryString("user_mobile"),
+					"invited": mobile
+				},
+
+				function(data) {
+					data = JSON.parse(data);
+					var _this = $('.tixing-' + i);
+					if(data.status == 1) {
+						_this.css('background', '#949494');
+						_this.css('color', '#575654');
+						_this.html('已经<br />发送');
+						_this.removeAttr("onclick");
+						$(".tishi-alert").show();
+					}
+					
+				}
+			);
+
+		};
+
+		$("#money").click(function() {
+			var abc = $("#money").attr('_val');
+
+			$.post(INV_AWARD, {
+					"user_mobile": GetQueryString("user_mobile"),
+					"reward": abc
+				},
+
+				function(data) {
+					$('.show-'+abc).attr('onclick', 'return false;');
+					$('.show-'+abc).css('color', '#686868');
+					data = JSON.parse(data);
+					$(".cpm").hide();
+					$(".w-ka-cpm").show();
+				}
+			);
+		});
+	</script>
+
+</html>

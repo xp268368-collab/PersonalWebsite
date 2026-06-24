@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8" />
+		<title>我的见点奖励</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<link rel="stylesheet" type="text/css" href="css/base.css" />
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<script type="text/javascript" src="js/index.js"></script>
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css" />
+		<style>
+
+		</style>
+	</head>
+
+	<body  style="background: #F4F4F4;">
+		<img style=" width: 100%;" src="img/cx.png" />
+		<div style=" width: 90%; margin-left: 5%;">
+		    <h3 class="text-center">------规则说明------</h3>
+		    <p>(1)用户购买商品后，会根据每一份商品的订单时间顺序在全国公排网上占一个点位。</p>
+		    <p>(2)一份商品占有一个点位，若同一用户购买10份商品，则占有10个点位。</p>
+		    <p>(3)该商品根据全国的总体销售量，形成一个公排网，按照先到先得的顺序排列，每一层的点位数二二倍增，用户每占一个点位，排在您伞状区下面的每一个点位，你都有1元奖励，一共10层，共计2046个点位，也就是说您只需花100元购买一件商品，占住一个点位，哪怕什么都不需要做，迟早可以拿到2046元“见点奖”，消费变投资！纯静态消费返利，不伤人脉。</p>
+		    <p>(4)用户获得的奖励会直接进入用户账户中，用户可以在
+“我的-我的见点奖励”查看自己获得的见点总值，也
+可以在“我的-我的见点奖励-见点奖励记录”查看明细
+记录。   
+</p>
+		    <p style=" text-align: center; color: #ccc;">最终解释权归脉呗所有</p>
+        </div>
+	</body>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+
+		$(".z-tab ").children().each(function(index) {
+			$(this).on("click", function() {
+				$(".z-tab ").children().removeClass("j_xiahuax")
+				$(".gongneng").hide();
+				$(this).addClass("j_xiahuax");
+
+				$(".gongneng").eq(index).show();
+			});
+		});
+	</script>
+
+</html>

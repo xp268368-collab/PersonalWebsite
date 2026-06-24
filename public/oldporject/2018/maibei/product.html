@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8" />
+		<title>脉呗</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<link rel="stylesheet" type="text/css" href="css/base.css" />
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<script type="text/javascript" src="js/index.js"></script>
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css" />
+		<script src="js/swiper.3.1.2.min.js" type="text/javascript" charset="utf-8"></script>
+		<link rel="stylesheet" type="text/css" href="css/swiper.3.1.2.min.css"/>
+		<style>
+			.box-carousel {
+				height: auto;
+			}
+		
+		.swiper-slide .z-icon{ height:100%; width:100%; background: #fff;}
+			
+		</style>
+
+	</head>
+
+	<body>
+		<div>
+		<div class="swiper-container box-carousel">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide "><img class="z-icon" src="img/icon1.jpg"></div>
+				<div class="swiper-slide "><img class="z-icon" src="img/icon2.jpg"></div>
+				<div class="swiper-slide "><img class="z-icon" src="img/icon3.jpg"></div>
+				<div class="swiper-slide "><img class="z-icon" src="img/icon4.jpg"></div>
+			</div>
+		</div>
+		<div style="font-size: 0.875rem; ">&nbsp;&nbsp; 皓乐口腔医生植物分子气泡牙膏120ml+50ml<br />
+		<span style="color: #C175D9; font-size: 0.875rem;">&nbsp;&nbsp; ￥249</span>
+		</div>
+		<!--<div style="position: relative;">
+			<img style="width:10rem; height:auto; padding-bottom:50px ; display: block; margin: 10px auto; margin-top: 30px;" src="img/shyt.jpg" />
+			<div style="position: absolute; font-size: 0.875rem; bottom: 0; left: 0;">&nbsp;&nbsp; 皓乐口腔医生植物分子气泡牙膏120ml+50ml<br />
+				<span style="color: #C175D9; font-size: 0.875rem;">&nbsp;&nbsp; ￥249</span>
+			</div>
+
+		</div>-->
+		<div class="z-xiant-home">
+			<div class="z-neibu clearfix">
+				<div class="pull-left z-you">
+					<p>规则：1套</p>
+					<p>上市时间：2016年7月</p>
+					<p>剩余10瓶</p>
+				</div>
+				<div class="pull-right z-zuo">
+					<!--<p><a style="color:#C175D9;" href="showpping.html">购物车</a></p>-->
+					<span class="z-btnan2"><a style="color: #FFFFFF;" href="submit.html">立即购买</a></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="z-tab clearfix">
+			<div class="j_xiahuax">商品详情</div>
+			<div>商品参数</div>
+		</div>
+		<div class="gongneng clearfix" style="display: block; padding: 0; padding-bottom: 50px; ">
+			<img style=" width: 100%;" src="img/xiangqing.jpg" />
+		</div>
+		<div class="gongneng clearfix" style="padding-bottom: 50px;">
+
+			<div class="pull-left" style="width: 30%;">
+				<p>功效：</p>
+				<p>品牌：</p>
+				<p>型号：</p>
+				<p>功能：</p>
+				<p>适用对象：</p>
+				<p>规格类型：</p>
+				<p>保质期：</p>
+				<p>是否含氟：</p>
+				<p>产地：</p>
+				<p>是否进口：</p>
+			</div>
+			<div class="pull-left changdu">
+				<p>其他</p>
+				<p>皓乐</p>
+				<p class="z-chaochu">皓乐口腔医生植物分子气泡牙膏</p>
+				<p class="z-chaochu">去牙渍 防蛀/固齿 口气清新 清洁 牙周护理 清火</p>
+				<p>通用</p>
+				<p>套装</p>
+				<p>3年</p>
+				<p>不含氟</p>
+				<p>中国大陆</p>
+				<p>国产</p>
+
+			</div>
+		</div>
+
+		<div class="footr clearfix">
+			<div>
+				<a href="product.html"> <img src="img/sy.png" /></a>
+				<p class="z-f4f4 text-center">首页</p>
+			</div>
+			<div>
+				<a href="task.html"><img src="img/rw.png" /></a>
+				<p class="z-f4f4 text-center">任务</p>
+			</div>
+			<div>
+				<a href="my.html"><img src="img/wd.png" /></a>
+				<p class="z-f4f4 text-center">我的</p>
+			</div>
+		</div>
+	</body>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+
+		$(".z-tab ").children().each(function(index) {
+			$(this).on("click", function() {
+				$(".z-tab ").children().removeClass("j_xiahuax")
+				$(".gongneng").hide();
+				$(this).addClass("j_xiahuax");
+
+				$(".gongneng").eq(index).show();
+			});
+		});
+
+		var mySwiper = new Swiper('.box-carousel', {
+			loop: true,
+
+		})
+	</script>
+
+</html>

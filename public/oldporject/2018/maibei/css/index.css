@@ -1,0 +1,214 @@
+
+.head-logo{ height: 80px; width: 100%; background: #eff3f4; overflow: hidden;}
+.head-content{height: 70px; width: 100%; background: #fff; margin-top:5px;}
+.head-logo img{ height:40px; width: auto; background-size: contain; margin:15px 0 15px 20px;}
+
+
+
+.has-zdy .form-control {
+  border-color: #c175d9;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+          box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+}
+.has-zdy .form-control:focus {
+  border-color: #c175d9;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 6px #c175d9;
+          box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 6px #c175d9;
+}
+.has-zdy .form-control-feedback {
+  color: #c175d9;
+  line-height: 26px;
+}
+.in-sign .z-shuru{padding-left: 50px; }
+
+.btn-sign{width: 100%;  background: #c175d9;  font-size: 16px; color: #fff; border-radius: 8px;  }
+
+.in-sign{ width: 90%;margin-top: 1rem; margin-left:5%;}
+
+section .form-group{margin-bottom:1rem;}
+.z-foot{margin-top: 10px;  color: #C175D9;}
+
+
+.dialog-msg { position: fixed; top: 50%; left: 0%; width: 100%; text-align: center; font-size: 16px; }
+.dialog-msg span{ background: rgba(0,0,0,0.8); color:#ffffff; padding: 8px 15px 9px; border-radius: 10px; }
+
+
+	.pay_list_c1 {
+				width: 24px;
+				height: 18px;
+				float: left;
+				padding-top: 3px;
+				cursor: pointer;
+				text-align: center;
+				margin-right: 10px;
+				background-image:url(../img/inputradio.png);
+				background-repeat: no-repeat;
+				background-position: -24px 0;
+			}
+			
+			.radioclass {
+				float: none;
+				opacity: 0;
+				cursor: pointer;
+				-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+				filter: alpha(opacity=0);
+			}
+			
+			.on_check {
+				background-position: 0 0;
+			}
+			
+.z-show{height: 150px;}
+
+.z-duicuo{margin-top: 58px; padding-left: 10px;}
+.z-dico{ width: 25%; height: 80px; margin: 20px 0px; }
+.z-wenzi{font-size: 16px; margin-top: 30px; }
+
+.z-conter{ width: 60%; height: 100%; padding-right: 20px; margin: 0 auto; position: relative;overflow: hidden;}
+.s-wenzi{ margin-top: 50px; width: 100%;  position: absolute; bottom: 10px; left: 0;}
+.z-show{background: #FFFFFF; margin-top: 20px;}
+.z-jisu{padding-right: 20px;}
+.z-jisu p{ background: #f4f4f4; width: 20px; font-size: 15px; cursor:pointer;   text-align: center; border-bottom: 1px solid #CCCCCC; border-top: 1px solid #CCCCCC; border-left: 1px solid #CCCCCC;}
+.z-jisu input{ background: #f4f4f4; width: 20px; font-size: 15px;   text-align: center; border-bottom: 1px solid #CCCCCC; border-top: 1px solid #CCCCCC; border-left: 1px solid #CCCCCC;}
+
+.z-color{color: #c175d9; font-size: 16px; font-weight: bold;}
+
+/*尾部*/
+
+.footr{width: 100%;  background: url(../img/dia.png)no-repeat; background-size: 100% 100%; position:fixed; bottom: 0; left: 0; }
+.footr div{ margin-top: 5px; float: left; text-align: center; }
+.footr a:nth-child(1){height: 30px; display: inline-block; }
+.footr a:nth-child(2){height: 30px; display: inline-block; }
+.footr a:nth-child(3){height: 30px; display: inline-block; }
+.footr img{ height: 30px;}
+.z-f4f4{ color: #CCCCCC; margin-bottom: 2px;}
+
+
+.z-wunai {width: 100%;  }
+.z-wunai a{ text-align: center; padding-top: 45px; color: #FFFFFF;}
+.z-wunai a:nth-child(1){float: left;  width: 20%; height: 50px; background: url(../img/dfk.png) no-repeat center center;}
+.z-wunai a:nth-child(2){float: left; width: 20%; height: 50px; background: url(../img/dfh.png) no-repeat center center;}
+.z-wunai a:nth-child(3){float: left; width: 20%; height: 50px; background: url(../img/yfh.png) no-repeat center center; }
+.z-wunai a:nth-child(4){float: left; width: 20%; height: 50px; background: url(../img/yes.png) no-repeat center center;}
+.z-wunai a:nth-child(5){float: left; width: 20%; height: 50px; background: url(../img/yno.png) no-repeat center center;}
+
+
+
+.z-two{ width:100%; padding:10px 20px 0; background: #FFFFFF; position: fixed; bottom: 70px; left: 0;}
+.z-two p{ width: 40%; text-align: center; margin-top: 5px;}
+.z-two button{ background:#c175d9; border:none; padding: 3px 10px; border-radius: 5px; color: #FFFFFF;}
+
+/* 任务*/
+
+.z-xiant{ height: 5rem; width: 100%; border-top: 1px solid #F4F4F4; border-bottom: 1px solid #F4F4F4; text-align: center; }
+
+.z-xiant span{ line-height: 5rem; font-size:0.85rem;}
+.z-xiant .z-bangz{ font-size: 14px; border-radius: 5px; border: 1px solid #c175d9; color: #C175D9; padding: 5px; margin-left: 30px;}
+.z-xiant strong{color: #C175D9;}
+.z-btnan{background:#c175d9; margin-top: 30px; border:none; width:12rem; margin-left:4rem; height:35px;border-radius: 5px; color: #FFFFFF;}
+.on-xiangzi{position: fixed; width: 100%; height: 100%; background: rgba(0,0,0,.3); z-index: 1; display: none;}
+
+.z-jihe{width: 16rem;  position: absolute; top: 40%; left: 2rem; padding-top: 20px;background: #FFFFFF; text-align: center;}
+.z-kengding{width: 100%; height: 30px; border-top: 1px solid #C175D9; color: #C175D9; text-align: center; line-height: 30px;}
+.zhanshi{ text-align: center; color: #C175D9;}
+/*首页*/
+.z-xiant-home{ height: 130px; width: 100%; background: #eff3f4; overflow: hidden;}
+
+.z-neibu{ background: #FFFFFF; padding: 15px 0; margin-top: 5px;  }
+
+.z-you{margin-left: 20px;}
+.z-zuo{margin-right: 20px;}
+.z-zuo p{background: url(../img/gwche.png) no-repeat 2px center; height: 30px; padding-top: 2px; line-height: 30px; padding-left: 30px; width: 80px; border:1px solid #C175D9; border-radius: 5px;}
+
+.z-btnan2{background:#c175d9; margin-top: 30px;  display: block; text-align: center; line-height: 30px; width:80px;  height:30px;border-radius: 5px; color: #FFFFFF;}
+.z-tab div{width: 50%; float: left; text-align: center; line-height: 40px; font-size: 16px; font-weight: 700;border-bottom: 1px solid #CCCCCC; background: #FFFFFF;}
+.z-tab .j_xiahuax{ border-bottom: 1px solid #C175D9; color: #C175D9;}
+.gongneng{padding: 20px; display: none;}
+.changdu{ width: 60%; margin-left: 10%;}
+.z-chaochu{white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+
+/*我的页面*/
+
+.z-lianbiao{ width: 100%; background: #FFFFFF; margin: 10px 0;}
+.z-lianbiao li a{ overflow: hidden;color: #000000; width: 100%; height: 100%; display: block;}
+.z-lianbiao li{overflow: hidden; padding: 8px 15px; border-bottom: 1px solid #F4F4F4;}
+.z-lianbiao li img{ height:26px ;}
+.z-lianbiao li span{ line-height:26px; padding-left: 50px;}
+
+
+/*我的订单*/
+.j_tabmy{ width: 100%; background: #FFFFFF;}
+.j_tabmy li{ height: 40px; line-height: 40px; text-align: center; float: left; padding: 0;}
+.j_xz{ display: none;}
+.j_xhx{border-bottom: 1px solid #C175D9; color: #C175D9;}
+
+.z-wenhao{border:1px solid #FFFFFF; color: #FFFFFF; border-radius: 50%; width: 15px; height: 15px; text-align: center; line-height: 15px; display: inline-block;}
+
+/*规则*/
+
+.z-yy{ width:100%; height:100%; position:fixed; top:0; left:0; background:#000; opacity:0.3;}
+.z-alert{ padding: 1rem 0; width:16rem;  position:absolute; top:40%; left:2rem; z-index:1; border-radius:5px; background: #FFFFFF;
+top:15%;  margin-bottom:2rem; border: 2px dashed #C175D9;border-radius:10px;}
+.z-fsize{ font-size:14px; font-weight:bold; padding:0 0.8rem 0.8rem;}
+.z-alert button{ margin:0 1rem; font-weight:bold; background:#c49e47; color:#fff; }
+
+
+.z-close{position: absolute; right:-5px;top: -0.7rem; height:1.5rem; width:1.5rem; background-size: 100% 100%;}
+.z-center{position: absolute; top: -1.5rem; height:2.5rem; width: 7rem; left:0rem; background-size: 100% 100%;}
+body .btn.focus, body .btn:focus, body .btn:hover{ color:#fff;}
+
+.foot-font{margin:1.5rem 1rem 1rem 2.5rem; font-size:14px; }
+.foot-font p{ position:relative; font-size:14px; }
+.foot-font p span{ position:absolute; top:2px; left:-24px;}
+.zibiao{height:16px; width:16px; border-radius:50%; border: 1px solid #363535; text-align:center; display:inline-block; font-size:14px; line-height:16px; color:#5e5e5e;}
+
+/*提交订单*/
+.dizhi{ hwidth: 100%; padding: 1rem 30px;}
+
+
+
+.z-tjdd{ height: 50px; text-align: center; width: 100%;position: fixed; bottom: 0; left: 0; background: #FFFFFF; }
+.z-asdq{ line-height: 50px; }
+.z-tjdd button{ border: 0; background: #C175D9; color: #FFFFFF; height: 100%; width:100px;}
+.z-tongyi{ text-align: center; font-size: 12px; height: 14px; width: 170px; margin: 0 auto;}
+.z-tongyi span{ line-height: 23px;}
+
+
+
+
+
+.iin-sign{ width: 100%;margin-top: 2rem; }
+.z-atlast{ height:28px; width: 100%; background-size: 100% 100%; margin-top: 1rem; border-bottom:1px solid #F4F4F4;}
+.z-atlast span{ width: 30%; line-height: 24px; text-align: right; }
+body .z-atlast select{ width: 80%;  outline:none; resize: none; text-indent: 2em; text-align: center; margin-top: 3px;}
+.z-atlast input{ width: 70%; text-indent: 2em; background: #FFFFFF; font-size: 14px; margin-top: 3px;}
+
+/*积分明细*/
+.gongneng ul {padding-bottom: 70px;}
+.gongneng li{height: 60px; border-bottom: 1px solid #F4F4F4;  font-size: 14px; background: #FFFFFF; }
+
+.z-zhong{ padding: 5px 20px;}
+.gongneng li p{ margin: 0; margin: 3px 0;}
+.gongneng li span{ color: #CCCCCC;}
+.z-plus{ line-height: 50px; color: #C175D9;}
+
+/*见点奖励*/
+.z-yanse{ text-align: center; color: #FFFFFF; margin: 0; font-size: 14px; line-height: 26px;}
+
+/**/
+
+.z-kkf{ background: #FFFFFF;  padding: 10px; border-top: 1px solid #F4F4F4;}
+.z-kka{ border:1px solid #F4F4F4; display: inline-block; padding: 5px; margin: 0 20px;}
+.z-kkb{ border:1px solid #C175D9;display: inline-block; padding: 5px; background: #C175D9; color: #FFFFFF;;}
+
+.z-timubt{background: #FFFFFF; border-bottom: 1px solid #F4F4F4; padding: 8px 20px; color: #C175D9;font-size: 14px;}
+
+
+
+
+
+
+
+
+
+

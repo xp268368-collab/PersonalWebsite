@@ -1,0 +1,37 @@
+@media screen and (min-width: 768px) {
+	html {
+		background: #121212 !important;
+	}
+
+	body {
+		position: relative !important;
+		width: 375px !important;
+		min-width: 0 !important;
+		max-width: 375px !important;
+		margin: 16px auto !important;
+		background: #1c1c1e !important;
+		overflow-x: hidden !important;
+		box-shadow: 0 18px 60px rgba(0, 0, 0, .45);
+	}
+
+	.z-head {
+		z-index: 0 !important;
+	}
+
+	#hand,
+	.gz,
+	.z-zbtn,
+	#j_time {
+		z-index: 1 !important;
+	}
+
+	.z-head,
+	.rule-box,
+	.no-win,
+	.yes-win,
+	.not-winning,
+	.winning {
+		left: 0 !important;
+		width: 100% !important;
+	}
+}

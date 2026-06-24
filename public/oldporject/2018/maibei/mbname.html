@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>姓名</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<link rel="stylesheet" type="text/css" href="css/base.css"/>
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css"/>
+
+	</head>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+	</script>
+	<body style="background: #F4F4F4;">	
+		
+		<div style="background: #FFFFFF; margin-top: 5px; ">
+		<section class="iin-sign" style="background: #FFFFFF; margin: 0;  padding-top:  1rem; padding-bottom: 20px;">
+			<form  method="post">
+			<div class="z-atlast clearfix" style="margin: 0;padding-bottom: 35px;">
+				<span class="pull-left">姓名：</span>
+				<input id="id_zhifubao" type="text" class=" pull-left" placeholder="输入您的真实姓名" />
+			</div>
+			
+			
+         	<p style="width: 100%; background: #F4F4F4; height: 5px;"></p>
+			
+		
+			<p class="z-btnan" style=" text-align: center; line-height: 35px;" id="j_refer">完成</p>
+		</form>
+	</div>
+		</section>
+	
+		<script>
+					
+	function dialog(str, url, time) {
+		time = time ? time : 1500;
+		$('body').append('<div class="dialog-msg"><span>' + str + '</span></div>');
+		setTimeout(function() {
+			$(".dialog-msg").remove();
+			if(url) {
+				location.href = url;
+			}
+		}, time);
+	}
+
+	var  s_zfb= $('#id_zhifubao'); //ka
+
+
+	var s_xx = $('#site_dizhi'); //详细地址
+	$('#j_refer').click(function() {
+		if(s_zfb.val() == "") {
+			dialog('请输入你的姓名');
+			return false;
+		}
+		
+
+	
+
+		
+
+	});
+		</script>
+	</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

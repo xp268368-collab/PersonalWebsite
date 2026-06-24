@@ -1,0 +1,43 @@
+@media screen and (min-width: 430px) {
+	html {
+		background: #121212 !important;
+	}
+
+	body {
+		width: 375px !important;
+		min-width: 0 !important;
+		max-width: 375px !important;
+		margin: 16px auto 56px !important;
+		overflow-x: hidden !important;
+		background: #79c3d0 !important;
+		box-shadow: 0 18px 60px rgba(0, 0, 0, .45);
+	}
+
+	.swiper-container,
+	.box-carousel,
+	.z-carousel {
+		width: 100% !important;
+		max-width: 375px !important;
+	}
+
+	.fix-number {
+		left: 50% !important;
+		width: 375px !important;
+		max-width: 375px !important;
+		margin-left: -187.5px !important;
+	}
+
+	#j_time {
+		left: 50% !important;
+		max-width: 355px;
+		margin-left: 0 !important;
+		transform: translateX(-50%);
+		white-space: nowrap;
+	}
+}
+
+.swiper-slide .z-icon,
+.z-tab img,
+.icoch img {
+	object-fit: cover;
+}

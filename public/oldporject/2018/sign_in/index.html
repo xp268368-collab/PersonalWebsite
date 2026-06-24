@@ -1,0 +1,375 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>签到</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<script type="text/javascript" src="js/jquery-1.8.3.min.js"></script>
+		<link rel="stylesheet" type="text/css" href="css/sign.css" />
+		<script type="text/javascript" src="js/calendar.js"></script>
+		<link rel="stylesheet" href="css/bootstrap.min.css" />
+		<script src="../common/api-address.js" type="text/javascript" charset="utf-8"></script>
+		<script type="text/javascript">
+			document.getElementsByTagName("html")[0].style.fontSize = ((document.documentElement.clientWidth || window.innerWidth) >= 768 ? 375 : (document.documentElement.clientWidth || window.innerWidth)) / 20 + "px";
+				function funFromjs(){
+				//	alert(1);
+				document.getElementById("w-ka-cpm").style.display="none";
+				document.getElementById("qiandao").style.display="block";
+				document.getElementById("j_math").innerHTML="1";
+			}
+			$(function() {
+		
+				var aaa = GetQueryString("op");
+				if(aaa == 1) {
+					$(".guize").show();
+				}
+
+				//签到：历史记录	
+				var message = {
+					"state": "1",
+					"date": []
+				};
+				window.onload = function() {
+
+					var signList = [];
+					calUtil.init(signList);
+					$.post(SIGN_HISTORY, {
+							"user_mobile": GetQueryString("user_mobile")
+						},
+						function(data) {
+
+							var data2 = data.data.historyList;
+							//alert(data2)
+							var data1 = data2.replace(/:/g, "");
+							var data3 = data2.split(":");
+							data3.shift();
+							var data4 = data3;
+							var tDate = new Date();
+							var tday = tDate.getDate();
+							message.date.push(data4);
+							var oDate = new Date();
+
+							$(".j_math").html([data.data.exist]);
+
+							$("#btn_one").on("click", function() {
+								
+								if(data.data.is_sleep == "1"){
+									$(".cpm-two").show();
+									$(".j_size").html("宝宝休息中，请早晨6点后再来吧！");
+								}
+								 else if(data.data.right) {	//判断投1000元
+									$(".cpm").show();
+									$('#btn_one').addClass("disabled");
+									$('#btn_one').unbind();
+								}else{
+									$(".cpm-three").show();
+								}
+							});
+							if([data.data.is_use] != 1) {
+
+								$('.btn_two').addClass("disabled");
+								$('.btn_two').unbind("click");
+
+								$(".btn-chx").css("color", "#CCCCCC");
+							}
+
+							if(data4[0] == tday) {
+								$('#btn_one').addClass("disabled");
+								$('#btn_one').unbind("click");
+								$(".z_twin").html("再签一次");
+							} else {
+
+								$('.z_twin').addClass("disabled");
+								$('.z_twin').unbind();
+							}
+
+							for(var i = 0; i < data4.length; i++) {
+								signList.push({
+									"signDay": data4[i]
+								});
+							}
+							calUtil.init(signList);
+						},
+						"json"
+
+					)
+				};
+				
+				function GetQueryString(name) {
+					var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");
+					var r = window.location.search.substr(1).match(reg);
+					if(r != null) return unescape(r[2]);
+					return null;
+				}
+				$("#succeed").click(function() {
+					$(".cpm-two").hide();
+				});
+				$("#j_no").click(function() {
+					$(".cpm-three").hide();
+				});
+
+				$(".z-close").click(function() {
+					$(".guize").css("display", "none");
+					$(".ka-cpm").css("display", "none");
+					$(".w-ka-cpm").css("display", "none");
+				});
+				$("#j_gzz").click(function() {
+					$(".guize").show();
+
+				});
+
+				$('#interest').on('click', function() {
+					nb(2);
+					
+					$(".xjandll").html("加息卡");
+				});
+				$("#money").on('click', function() {
+					nb(1);
+					
+					$(".xjandll").html("现金");
+				});
+
+				$("#fengxiang").on("click", function() {
+					window.location.href = "wxd://shareClick";
+				});
+
+				var kg = true;
+				var kg_o = true;
+				var _this = 0;
+				var nowq = 0;
+
+				function nb(gg) {
+					$(".jgg").show();
+					$(".row span").each(function(i, n) {
+
+						$(n).click(function() {
+							nowq = this;
+							if(kg && kg_o) {
+								kg = false;
+								kg_o = false;
+
+								$(".row span").eq(i).css("background", "url(images/yuan1.png) no-repeat 50% 50%");
+								$(".row span").eq(i).css("background-size", "contain");
+								//$(".row span").eq(i).html("0.2元")
+								$(".btn-ch").show();
+								$(".z-wwenzi").show();
+
+								_this = $(".row span").eq(i);
+
+								$.post(SIGN_SIGN, {
+										"user_mobile": GetQueryString("user_mobile"),
+										"type": gg
+									},
+
+									function(data) {
+										data = JSON.parse(data);
+										if(data.status == 1) { //debugger;
+
+											_this.html([data.data]);
+											$("#font_money").html([data.data]);
+											now.className = "on";
+
+										} else {
+											$(".cpm-two").show();
+											$(".j_size").html(data.msg);
+										}
+									}
+								);
+							};
+						});
+
+					});
+
+				};
+				$('.my-success').on('click', function() {
+
+					$(".ka-cpm").hide();
+					$(".jgg").show();
+
+					$(".row span").each(function(i, n) {
+						kg = true;
+						$(n).on("click", function() {
+							$(".row span").unbind();
+
+							$(".row span").eq(i).css("background", "url(images/yuan1.png) no-repeat 50% 50%");
+							$(".row span").eq(i).css("background-size", "contain");
+							var f_this = $(".row span").eq(i);
+							$.post(SIGN_CARD, {
+									"user_mobile": GetQueryString("user_mobile"),
+
+								},
+
+								function(data) {
+									data = JSON.parse(data);
+									if(data.status == 1) { //debugger;
+										f_this.html([data.data.second]);
+										$("#font_money").html([data.data.max]);
+										now.className = "on";
+										$('.btn_two').addClass("disabled");
+										$('.btn_two').unbind();
+										$(".btn-ch").show();
+										$(".z-wwenzi").show();
+									} else {
+										$(".cpm-two").show();
+										$(".j_size").html(data.msg);
+									}
+								}
+							)
+
+						});
+					});
+				});
+
+				$.post(SIGN_HISTORY, {
+						"user_mobile": GetQueryString("user_mobile"),
+
+					},
+
+					function(data) {
+						data = JSON.parse(data);
+						$(".btn_two").click(function() {
+							if(data.data.exist < 1) {
+								$(".w-ka-cpm").show();
+							} else {
+								$(".ka-cpm").show();
+							}
+						});
+					}
+				);
+
+			});
+		</script>
+	
+	<link rel="stylesheet" href="../mobile-preview.css">
+</head>
+
+	<body>
+		<!--
+	作者：xp268368@163.com
+	时间：2016-07-07
+	描述：九宫格
+-->
+		<div class="jgg">
+			<img style=" width: 100%; height: auto; margin: 2rem 0;" src="images/jgg_T.png" />
+			<div class="jgg-box">
+				<div class="row">
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+					<span class="col-xs-4"></span>
+				</div>
+			</div>
+			<div class="btn-ch">
+				<div class="btn btn-chx btn_two">重新签到</div>
+			</div>
+
+			<p class="z-wwenzi">您今日的签到奖励为<span class="xjandll"></span><span id="font_money"></span>,可在我的奖励中查看。 （若对今天的签到奖励不满意，可用签到卡重新签到一次。）
+			</p>
+		</div>
+		<div style="position:absolute; top:0; left:0; width:100%; height:100%; background:url(images/qd_bg.jpg) no-repeat center 0; background-size:100% 100%; z-index:-1;"></div>
+
+		<div style="position:absolute; top:9rem; left:0; height: 3rem; width: 100%; text-align: center;">
+			<span class="z-gzz" id="j_gzz">活动规则</span>
+		</div>
+		<div class="cpm" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="border:2px solid #d1ac59;  border-radius:5px;">
+				<p class="text-center z-fsize">请选择你想要的奖励</p>
+				<div class="clearfix z-annium">
+					<span class="col-xs-4 col-xs-offset-1" id="money">现金</span>
+					<span class="col-xs-4 col-xs-offset-2" id="interest">加息卡</span>
+				</div>
+			</div>
+		</div>
+
+		<div class="ka-cpm" id="qiandao" style="display: none;">
+			<div class="z-yy" style="z-index:101;"></div>
+			<div class="z-alert" style="background: #f1e0ce; border-radius: 5px; top: 30%; z-index: 1002;">
+				<img class="z-close" src="images/5.png" />
+				<div class="z-wqdk" id="z-wqdk">
+					<span>x</span>
+					<span style="right: -1.9rem; line-height: 2.8rem;" class="j_math" id="j_math"></span>
+				</div>
+				<div class="text-center" id="text-center">
+					<button class="btn my-success ">立即使用</button>
+				</div>
+			</div>
+		</div>
+		<div class="w-ka-cpm" id="w-ka-cpm" style="display: none; ">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="background: #f1e0ce; border-radius: 5px; top: 30%;z-index: 1000;">
+				<img class="z-close" src="images/5.png" />
+				<div class="z-wqdk">
+					<span>x</span>
+					<span style="right: -1.9rem; line-height: 2.8rem;" class="j_math" id="j_math1"></span>
+				</div>
+				<div class="text-center">
+					<button class="btn my-success-two" id="fengxiang">立即分享</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="cpm-two" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="z-index: 2000;border:2px solid #d1ac59;  border-radius:5px;">
+				<p class="text-center z-fsize j_size">网络错误</p>
+
+				<div class="text-center">
+					<button class="btn my-success-two " id="succeed">确定</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="cpm-three" style="display:none;">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="z-index: 2000;border:2px solid #d1ac59;  border-radius:5px;">
+				<p class="text-center z-fsize">您的天天铺宝或定期金额不足1000元,现在去投资吧！</p>
+				<div class="text-center">
+					<button class="btn my-success-two " id="j_no">确定</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="block">
+			<div class="headr clearfix">
+				<img style="position: absolute; width: 8px; height: 40px; top:-25px; left: 50px;" src="images/rlg.png" />
+				<img style="position: absolute; width: 8px; height: 40px; top:-25px; right: 50px;" src="images/rlg.png" />
+
+				<div class="fl btn btn_two z_twin" style="font-weight:bold; color:#eace9c; font-size:16px; margin:1rem 0 0.5rem;">每日签到 </div>
+
+				<div class="btn btn-danger1   fr" id="btn_one" style=" font-weight:bold; color:#3a2703; padding:4px 12px; border:2px solid #cba757; width:80px;  font-size:16px; margin:1rem 1rem 0.5rem;">签到</div>
+			</div>
+			<div style="width:100%;  border-radius:5px;" id="calendar"></div>
+
+		</div>
+
+		<div class="guize">
+			<div class="z-yy"></div>
+			<div class="z-alert" style="top:20%; width: 18rem; left: 1rem;  border-radius:10px; background: #f8efe5; padding-bottom:0;">
+				<img class="z-close" src="images/5.png" />
+				<img class="z-center" src="images/7.png" />
+				<div class="foot-font">
+					<p style="margin-top:2rem;">E铺用户登录成功后需投资定期（或天天铺宝）≥1000元时，才可有签到资格哟。<span class="zibiao">1</span></p>
+					<p> 每日签到可随机获得0.1-2元的现金红包或0.1%-8%的加息卡。
+						<span class="zibiao">2</span></p>
+					<p>签到奖励均次日到账，可在“我的”→“我的奖励”下查看，系统结算期间（00：00-06：00）投资金额不符合标准，则奖励不到账。
+						<span class="zibiao">3</span></p>
+					<p> 签到奖励如果不满意，则可使用签到卡重新签到，最终奖励取两次签到最高值。（签到卡每日限用一次，且重新签到只能选择与首次签到相同类型的奖励）
+						<span class="zibiao">4</span></p>
+					<p>签到卡从“每日分享”获得。<span class="zibiao">5</span></p>
+					<p>分享后点击返回“E人一铺”，才可得到分享奖励。<span class="zibiao">6</span></p>
+					<p style="text-align: center; color:#999; font-size:12px; margin-top:1rem;">本次活动最终解释权归E人一铺所有。</p>
+				</div>
+
+			</div>
+		</div>
+
+	</body>
+
+</html>

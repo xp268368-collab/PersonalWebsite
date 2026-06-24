@@ -1,0 +1,18 @@
+body{background: #2b2521; color:#fff;}
+.z-headr{ height: 10rem; background:url(../img/1.jpg) no-repeat; background-size: 100% 100%;}
+
+.z-bodyr{ padding:0.5rem 1rem;}
+
+.z-bodyr .conter{ background: #2b2521; border-radius: 10px; width: 17rem; padding: 0 0.5rem; position:relative; }
+
+.z-fltu{ }
+
+
+.tu1{  font-size: 0.875rem; color:#bfb58e; line-height: 2rem;}
+.tu2{ width: 8rem; height:7rem; background-size: 100% 100%; }
+.z-wenzi{ width: 8.5rem; font-size:0.77rem; text-indent: 2em; line-height: 1.2rem;}
+.botton-font{ font-size: 0.77rem;line-height: 1.2rem; padding-bottom: 1rem;}
+.imgzh{ font-size: 0.77rem; }
+.z-btn{ width: 17rem;  height:1.8rem; margin:1rem 0 1rem 0.5rem;  }
+.z-btn img{ background-size:100% 100%; width:18rem; margin-left:1rem;}
+

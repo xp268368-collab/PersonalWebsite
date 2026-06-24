@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>银行卡</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<link rel="stylesheet" type="text/css" href="css/base.css"/>
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css"/>
+
+	</head>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+	</script>
+	<body style="background: #F4F4F4;">	
+		
+		<div style="background: #FFFFFF;">
+		<section class="iin-sign" style="background: #FFFFFF; margin: 0;  padding-top:  1rem; padding-bottom: 20px;">
+			<form  method="post">
+			<div class="z-atlast clearfix" style="margin: 0;">
+				<span class="pull-left">储蓄卡卡号：</span>
+				<input id="id_card" type="text" class=" pull-left" placeholder="请输入您的储蓄卡卡号" />
+			</div>
+			
+			<div class="z-atlast clearfix">
+				<span class="pull-left">开户银行：</span>
+				<input id="j_bank" type="text" class=" pull-left" placeholder="请输入您的开户行" />
+			</div>
+			
+         	
+			<p style="width: 100%; background: #F4F4F4; padding: 30px 0; color: #C175D9; text-align: center; font-size:12px;">温馨提示：此账号用于积分兑换和返现，请您务必填写正确。</p>
+		
+			<p class="z-btnan" style=" text-align: center; line-height: 35px;" id="j_refer">保存</p>
+		</form>
+	</div>
+		</section>
+		
+		<script>
+					
+	function dialog(str, url, time) {
+		time = time ? time : 1500;
+		$('body').append('<div class="dialog-msg"><span>' + str + '</span></div>');
+		setTimeout(function() {
+			$(".dialog-msg").remove();
+			if(url) {
+				location.href = url;
+			}
+		}, time);
+	}
+
+	var  s_phone= $('#id_card'); //ka
+	var s_name = $('#j_bank'); //neme
+
+	var s_xx = $('#site_dizhi'); //详细地址
+	$('#j_refer').click(function() {
+		if(s_phone.val() == "") {
+			dialog('请输入你储蓄卡账号');
+			return false;
+		}
+		
+		
+		if(!/^\d{16}|\d{19}$/.test(s_phone.val())) {
+			 dialog('您输入的银行卡有误');
+			return false;
+		}
+
+		if(s_name.val() == "") {
+			dialog('请输入您的开户行');
+			return false;
+		}
+		
+
+		
+
+	});
+		</script>
+	</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,46 @@
+
+
+
+
+
+.tit-btn span{line-height:30px;}
+.z-table{font-size: 12px; width: 100%;}
+.success1{ background: #181207; color:#aaa79c;}
+tr{height: 30px;}
+.kz-font{margin: 0.5rem 0;}
+ .font-wenzi{line-height: 3rem; height:2.5rem;  width: 18rem; margin-left: 1rem; color: #FFFFFF; font-weight: bold; text-indent:1em;}
+.aa{ height: 5rem; width: 100%;}
+.bb{ height: 5rem; width: 100%;}
+.conter .nav-pills>li.active>a, .conter .nav-pills>li.active>a:focus, .conter .nav-pills>li.active>a:hover{ background-color:#FFFFFF ; color:#c29738; font-size: 12px; font-weight: bold; 
+ border-bottom: 2px solid #c29738; border-radius: 0;}
+ body .nav>li>a:focus, body .nav>li>a:hover{ background-color: #000000;}
+
+.z-li a{width: 100%; border-bottom: 2px solid #ccc; color: #aaa79c; font-size: 12px; }
+body .nav-pills>li+li{ margin: 0;}
+.conter .col-xs-6{padding: 0;}
+.conter .col-xs-3{padding: 0;}
+.conter .col-xs-4{padding: 0;}
+
+.conter .nav-pills>li>a{border-radius: 0;}
+.person-img{height: 2rem; width:2rem; background-size: 100% 100%;}
+.chun-img{height: 3rem; width:2.5rem; background-size: 100% 100%;}
+.tab-bian{font-size: 12px; margin-top: 0.5rem; padding-bottom: 0.5rem;}
+.z-weit{line-height: 1rem;}
+.wenxzi{background: #f7e27e; padding:0.4rem 0.7rem; color: #bc4518; font-weight: bold;font-size:12px; }
+.z-phone{margin-right:2rem;}
+.hanggao{ margin-top: 0.5rem; color:#aaa79c ;}
+.foot{ padding: 1.5rem 0 2rem 0;}
+.z-btn{ width: 12rem; display: block;  text-decoration:none; margin-left: 4rem; height:1.5rem;  font-weight: bold; 
+box-shadow: inset 0px -10px 12px rgba(182, 149, 72, .2); 
+border-radius: 20px; border:1px solid #b69548; background: #fafbf1; font-size:0.75rem; text-align: center; line-height:1.5rem; font-size: 14px; color: #000;}
+
+
+
+.fanyan{ width:100%; padding:10px 1rem; border-top: 1px solid #F4F4F4;}
+
+.fanyan a{color:#C175D9; padding:1px 5px;   font-size:12px; border-bottom: 1px solid #C175D9;}
+
+
+.z-yaoshi img{height: 40px; }
+.z-yaoshi{  text-align: center; height: 80px; line-height: 80px;}
+.z-btnan{background:#c175d9; margin-top: 30px; border:none; width:12rem; margin-left:4rem; height:35px;border-radius: 5px; color: #FFFFFF;}

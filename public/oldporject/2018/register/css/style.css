@@ -1,0 +1,64 @@
+@charset "utf-8";
+/* CSS Document */
+
+html,body{ height: 100%; background: #ccc; font-family: "Microsoft Yahei"; color: #333; }
+.wrap{ width:100%; min-height: 100%; max-width: 640px; min-width: 320px; margin: 0 auto; overflow: hidden; background: #fff; font-size: 14px;}
+
+input[type="button"], input[type="submit"], input[type="reset"] {
+
+-webkit-appearance: none;
+border-raduis:0;
+
+}
+
+.dialog-msg { position: fixed; top: 50%; left: 0%; width: 100%; text-align: center; font-size: 16px; }
+.dialog-msg span{ background: rgba(0,0,0,0.8); color:#ffffff; padding: 8px 15px 9px; border-radius: 10px; }
+ body .form-control{ display:inline-block; width:inherit;}
+.top-pic img{width: 100%;}
+.register{  padding:30px 10px 20px;background:#f3e1ba;}
+.register .cont{ border-radius:10px; border:2px solid #cca534; padding-top: 40px; position: relative; background:#FFF;}
+.item-input{ height: 60px; line-height: 60px;  position:relative; }
+.item-input .item-label{ width:21%; text-align: right; color:#5e5e5e; padding-left: 5px; display: inline-block; vertical-align: middle;}
+.item-input .txt{ width: 70%; margin-left:5px; background:#f9f6ef;font-size: 12px;}
+.btn-form{padding:15px 0 20px 0;}
+.btn-form .btn-register{ width: 60%; margin-left:25%;border-radius: 20px; border:1px solid #b69548; background: #d3cba1;  font-size: 16px; height:36px; line-height:36px;color: #3a2703; box-shadow: inset 0px 10px 14px #ccc394; }
+.get-vericode{ padding:12px 5px; border:1px solid #cba757;  border-radius:3px; text-align:center; line-height:21px; color: #cba757; font-size: 15px; position:absolute; right:7%; top:8px; width:25%; }
+.get_verty_btn_dis{padding: 8px; background-color: #CCC; cursor:not-allowed; border-radius:3px; color: #fff; font-size: 15px; }
+.register .cont .reg-pic{  width: 70px; position: absolute; left: 50%; top: -30px; margin-left:-30px; }
+.register .cont .reg-pic img{width: 100%;}
+.about-top{background-color: #ffab43;}
+.about-top img{width: 100%;}
+.about-box{ background-color: #ffab43; padding:8px;}
+.about-box .cont{border-radius: 10px; background-color: #fff;}
+.about-box .cont .video{padding: 15px;}
+.about-box .cont .hd{ padding: 0px 5px;}
+.about-box .cont .i-box {margin-top:30px; }
+.about-box .cont .i-box .p-img{ width: 35%; vertical-align:middle;}
+.about-box .cont .i-box .p-img img{ width: 100%;}
+.about-box .cont .i-box .p-txt{ width:65%; text-indent: 2em; line-height: 1.5;}
+.bt{text-align: center; padding: 25px;}
+.bt p{display:inline-block; vertical-align:top; width:45%}
+.bt p span{ display:block; line-height:25px;}
+.bt img{ display: inline-block; vertical-align: middle; padding: 0px 10px; width: 35%;}
+#valicode{ width:25%; height:46px; position:absolute; right:7%; top:8px; border-radius:3px; display:none; }
+
+.foot{ padding: 40px 0 30px;}
+.z-btn-h{ width:100%; text-decoration:none; background-size:cover;}
+
+.form-control:focus{ background:#fff;}
+.juchi{ width:100%; background-size:cover; position:absolute; height:10px; top:-10px; left:0;}
+.xwb{ width:100%;color:#765612; position:relative;}
+.x-xwb{width:80%; margin-left:10%;}
+
+.x-xwb h3{}
+.x-xwb h4{ margin-top:20px; font-size:14px; font-weight:bold; margin-left:-6px;}
+.x-xwb p{ font-size:12px; margin:0;}
+.dib{ width:100%;}
+.z-erep{ width:100%; margin:10px 0;}
+
+
+
+
+
+
+

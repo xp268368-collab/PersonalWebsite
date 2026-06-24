@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8" />
+		<title>脉呗</title>
+		<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+		<link rel="stylesheet" type="text/css" href="css/base.css" />
+		<script src="js/jquery-2.1.4.min.js" type="text/javascript" charset="utf-8"></script>
+		<script type="text/javascript" src="js/index.js" ></script>
+		<link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="css/index.css" />
+		<style>
+
+		</style>
+	</head>
+
+	<body>
+		<div style="position: relative;">
+			<img style="width:10rem; height:auto; padding-bottom:40px ; display: block; margin: 10px auto; margin-top: 30px;" src="img/shyt.png" />
+			<div style="position: absolute; font-size: 0.875rem; bottom: 0; left: 0;">&nbsp;&nbsp; 范思哲（versase）蓝色牛仔淡香水75ml<br />
+				<span style="color: #C175D9; font-size: 0.875rem;">&nbsp;&nbsp; ￥249</span>
+			</div>
+		
+		</div>
+		<div class="z-xiant-home">
+				<div class="z-neibu clearfix">
+					<div class="pull-left z-you">
+						<p>规则：1瓶</p>
+						<p>上市时间：2016年7月</p>
+						<p>剩余10瓶</p>
+					</div>
+					<div class="pull-right z-zuo">
+						<p><a style="color:#C175D9;" href="showpping.html">购物车</a></p>
+						<span class="z-btnan2"><a style="color: #FFFFFF;" href="submit.html">立即购买</a></span>
+					</div>
+				</div>
+		</div>
+		
+		<div class="z-tab clearfix">
+			<div class="j_xiahuax">商品详情</div>
+			<div>商品参数</div>
+		</div>
+		<div class="gongneng clearfix" style="display: block;">
+		
+			<div class="pull-left">
+				<p>功效11111111：</p>       
+				<p>品牌号：</p>     
+				<p>型号：</p>       
+				<p>是否限量版：</p> 
+			</div>
+			<div class="pull-left changdu">
+				<p>抗菌</p>
+				 <p>两面针</p>
+				<p>家庭装</p>
+				<p>是</p>
+			</div>
+		</div>
+		<div class="gongneng clearfix">
+		
+			<div class="pull-left">
+				<p>功效：</p>       
+				<p>品牌号：</p>     
+				<p>型号：</p>       
+				<p>是否限量版：</p> 
+			</div>
+			<div class="pull-left changdu">
+				<p>抗菌</p>
+				 <p>两面针</p>
+				<p>家庭装</p>
+				<p>是</p>
+			</div>
+		</div>
+		
+		<div class="footr clearfix">		
+			<div><a href="product.html"> <img src="img/sy.png"/> </a></div>
+			<div><a href="task.html"><img src="img/rw.png"/></a></div>
+			<div><a href="my.html"><img src="img/wd.png"/></a></div>
+		</div>
+	</body>
+	<script>
+		document.getElementsByTagName("html")[0].style.fontSize = document.documentElement.clientWidth / 20 + "px";
+		
+		$(".z-tab ").children().each(function(index){
+			$(this).on("click",function(){
+				$(".z-tab ").children().removeClass("j_xiahuax")
+					$(".gongneng").hide();
+				$(this).addClass("j_xiahuax");
+				
+				$(".gongneng").eq(index).show();
+			});
+		});
+		
+	</script>
+
+</html>

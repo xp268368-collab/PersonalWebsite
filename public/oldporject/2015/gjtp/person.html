@@ -1,0 +1,316 @@
+<!doctype html>
+<html>
+
+	<head>
+		<meta charset="utf-8">
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=0">
+		<title>个人主页</title>
+		<script src="js/jquery-2.1.4.min.js"></script>
+		<script src="js/swiper.3.1.2.min.js"></script>
+		<link rel="stylesheet" href="css/swiper.3.1.2.min.css">
+		<link rel="stylesheet" href="css/mobile-preview.css?v=20260623">
+	</head>
+	<script>
+		(function(){
+			var clientWidth = document.documentElement.clientWidth || window.innerWidth || 375;
+			var previewWidth = clientWidth >= 430 ? 375 : clientWidth;
+			window.__mobilePreviewWidth = previewWidth;
+			document.getElementsByTagName("html")[0].style.fontSize = previewWidth / 20 + "px";
+		})();
+	</script>
+	<script>
+		$(function(){
+			
+		 var mySwiper = new Swiper ('.box-carousel', {
+		    loop: true,
+		    autoplay: 2000,
+		  
+		  })
+		
+		
+		$(".fix-number div").width((window.__mobilePreviewWidth || document.documentElement.clientWidth)/3+"px");
+		});
+	</script>
+    <!--时间插件-->
+		<script>
+			window.onload=function(){
+				setInterval(function() {
+					tick("j_time",2015, 9, 30,2,2,2);
+				}, 1000);
+
+				function tick(name,year, mon, day,shi,fen,miao) {
+					// 目标时间
+					var oTargetDate = new Date();
+					oTargetDate.setYear(year);
+					oTargetDate.setMonth(mon, day); // 6月1日
+					oTargetDate.setHours(shi,fen,miao, 0);
+					var nTarget = oTargetDate.getTime();
+					// 当前时间
+					var oNowDate = new Date();
+					var nNow = oNowDate.getTime();
+					// 总秒数
+					var total = parseInt((nTarget - nNow) / 1000);
+					// 转换
+					var d = parseInt(total / 86400);
+					total %= 86400;
+					var h = parseInt(total / 3600);
+					total %= 3600;
+					var m = parseInt(total / 60);
+					total %= 60;
+					var s = total;
+			
+					document.getElementById(name).innerHTML='倒计时：' + d + '天' + h + '小时' + m + '分钟' + s + '秒';
+				}
+				
+			};
+		</script>		
+	<style>
+		*{padding:0;margin:0; font-size: 0.75rem;}
+		h1,h2,h3,h4,h5,h6,strong,b{ font-weight:normal;}
+		i,em{font-style:none;}
+		body{ font-size:12px; background:#79c3d0;}
+		a{ text-decoration:none; color:#000;}
+		ul,ol{list-style:none;}
+		.clearfix:after{ display:block; content:''; clear:both;}
+		.clearfix{ zoom:1;}
+		img{vertical-align:top;}
+		.fl{ float:left;}
+		.fr{ float:right;}
+		
+		.box-carousel {
+		    
+		    height: 10rem;
+		}  
+		.swiper-slide .z-icon{ height:100%; width:100%; background: #fff;}
+		
+		.number{ height:3.5rem; width:100%; background:#79c3d0;}
+		.number table{ width:100%; text-align:center; font-size:1rem;}
+		.number table tr{ line-height:1.5rem;}
+		.number-bottom{ height:3.125rem; line-height:3.125rem; padding-left:1rem; color:#fff; font-family:Arial '黑体'; width:100%; background:url(images/ioc2.png) repeat-x; background-size:contain;}
+		.number table td{ font-size:0.875rem; font-weight:700;}
+		.wwe td{ color:#fff;}
+		.x-icon{ width:20rem; height:10rem; background:yellow;}
+		
+		.z-carousel{ height:12rem; width:100%; background: #fff;;}
+	
+		
+		.nav-box{ height:3.5rem; }	
+		.nav-box div{ height:2rem; width:5rem; margin-top:1rem; font-size:1rem; line-height:2rem; overflow:hidden; color:#fff;	 }
+		.z-fl{ float:left; background:#cc4833;   text-align: center; cursor: pointer; white-space: nowrap;border-radius:0 0.4rem 0.4rem 0; }
+		.z-fr{ float:right; background:#cc4833;  text-align: center;cursor: pointer;  white-space: nowrap;border-radius:0.4rem 0 0 0.4rem;}
+		
+		
+	
+		.boss-box{ width:20rem; margin:0 auto; margin-bottom:1.2rem; background:#fff;}
+		.box-list1{  width:10rem; margin:0 auto; }
+		.box-list1 .list-sh{  background:#fff; border-radius:0.3rem;display:inline-block;padding:0.32rem; }
+		.box-list1 .list-sh img{  width:100%; height:auto;}
+		
+	
+		.stern{ text-align: center;  font-family: "微软雅黑"; font-size: 0.7rem; font-weight:500; color: #000; padding-bottom: 2.5rem;}
+		.rname i{ font-style:normal;}
+		.rname{ margin-top:1rem;}
+		.namecolor1{ margin-left:0.5rem;}
+		.namecolor2{ margin-right:0.5rem;}
+		.fix-number{ height:2.4rem; background:#ef595a; position:fixed; bottom:0; left:0; width:100%; z-index:1;}
+		.fix-number .chunk{ text-align:center; line-height:2.4rem; float:left; color:#fff; font-size:0.875rem; font-weight:500; font-family:'黑体';}
+
+		.fix-number .chunk a{ color:#fff;}
+		.monica{ background:url(images/cans.png) no-repeat 9% 45%;  }
+		.monica2{ background:url(images/xin.gif) no-repeat 9% 45%;  }
+		.monica3{ background:url(images/adda.gif)no-repeat 9% 45%;  }
+		
+		.dwtx{margin-bottom:1rem;width:18.875rem; padding-left:1rem;background:#ef595a; border:0.0625rem solid #ef595a; }
+		.dwtx p{font-family:'黑体'; font-size:0.875rem; color:#fff; font-weight:500; }
+		body .textp1{   display:inline-block; font-weight:bold; background:#FFF; color:#ef595a;  padding:0.3rem 0.2rem;  border-radius:2px;margin:0.5rem 0;}
+		.textp2{  margin-bottom:0.5rem;}
+		
+		.photo{ width:19rem; margin:0 auto; background:#fff; text-align:center; border-radius:0.35rem; margin-bottom:1.2rem;}
+		.tname{ font-size:0.875rem; font-family:'黑体'; font-weight:bold; color:#e5206f; line-height:1.5rem;}
+		.tname2{ font-size:0.875rem; font-family:'黑体'; font-weight:bold; color:#e5206f; }
+		.tname i{ font-style:normal;  font-size:0.875rem; }
+		.photo-pic{ width:18rem; margin:0 auto;}
+		.photo-pic img{ width:100%; height:auto; margin:0.5rem 0;}
+		.nav-box-bj{ background:#fff;font-family:'黑体'; font-weight:500; height:1.5rem; line-height:1.5rem;color:#000;}
+		.nav-box-bj .span11{ padding-left:8.5rem; font-size:0.875rem;}
+		#j_time {
+			position: fixed;
+			top: 10px;
+			left: 50%;
+			z-index: 100;
+			margin-left: -98px;
+			color: #D71A31;
+			font-family: 'Arial';
+			font-size: 14px;
+			font-weight: bold;
+		}
+		
+		.z-em{ padding-right:1rem;}
+		.photo span{ font-size:0.875rem;}
+    </style>
+    
+    
+	
+
+	<body>
+    	<div id="j_time"></div>
+		<div class="swiper-container box-carousel">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide blue-slide"><img class="z-icon" src="images/icon.png"></div>
+				<div class="swiper-slide red-slide"><img class="z-icon" src="images/icon2.png"></div>
+				<div class="swiper-slide orange-slide"><img class="z-icon" src="images/icon3.png"></div>
+			</div>
+		</div>
+		<!--头部轮播图 -->
+		<div class="number">
+			<table>
+				<tbody>
+					<tr>
+						<td>报名人数</td>
+						<td>累积投票</td>
+						<td>浏览量</td>
+					</tr>
+					<tr class="wwe">
+						<td>12</td>
+						<td>34</td>
+						<td>56</td>
+					</tr>
+					<tr>
+				</tbody>
+			</table>
+		</div>
+        <!--表格 -->
+        <div>
+            <div class="dwtx">
+                
+                <p class="textp1">张忙忙参赛宣言:</p>
+                <p class="textp2">同一个世界 同一个梦想</p>
+            </div> 
+            <!--参赛宣言-->
+            <div class="photo">  
+                 <span class="tname"><span  class="z-em">张华</span>编号：<span>111</span></span></br>	
+                <span class="tname">排名：<span class="z-em">45634</span>  票数：<span>111</span></span>
+                <div class="photo-pic">
+                    <img src="images/0df431adcbef760902aa8ae42bdda3cc7cd99e23.jpg">
+                    <img src="images/5882b2b7d0a20cf4f24f613572094b36adaf9979.jpg">
+                </div>
+                
+            </div>
+            <!--照片-->
+         
+            <!--按钮-->
+		</div>
+		<!--<div class="j_tab">
+        	<div class="nav-box-bj">
+            	<span class="span11">前十名</span>
+            </div>
+            
+			<div class="boss-box clearfix">
+				<div class="box-list1 fl">
+					<div class="list-sh ">
+						<img src="images/5882b2b7d0a20cf4f24f613572094b36adaf9979.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+					<div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+					<div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+					<div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+					<div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+				</div>
+				<div class="box-list1 fr">
+					<div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+                    <div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+                    <div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+                    <div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+                    <div class="list-sh ">
+						<img src="images/63d0f703918fa0ec40d5b2f7229759ee3d6ddb3e.jpg">
+						<div class="clearfix rname">
+							<span class="fl namecolor1">45号:周星驰</span>
+							<span class="fr namecolor2"><i class=" matchcolor">12345</i>票</span>
+						</div>
+					</div>
+					
+			
+				</div>
+
+			</div>
+		</div>-->
+		<div class="stern">
+       		 <p>你好</p>
+			<p>技术支持:微早教
+
+		</p>
+		</div>
+       <!--尾部文字 -->
+       <div class="fix-number clearfix">
+			<div class="chunk">
+         	   <a href="index.html">
+                <p class="monica">返回主页</p>
+                </a>
+            </div>
+			<div class="chunk">
+            <a href="javascript:">
+            
+                <p class="monica2">修改信息</p>
+                </a>
+            </div>
+			<div class="chunk">
+            <a href="#">
+                <p class="monica3">分享好友</p>
+                </a>
+            </div>
+       </div>
+	</body>
+
+</html>
